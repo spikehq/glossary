@@ -90,6 +90,7 @@
                 "description": {{{json site.description}}},
                 "url": {{{json (concat site.url "/")}}},
                 "inLanguage": "en",
+                {{#unless isTerm}}{{#if dateModified}}"dateModified": {{{json dateModified}}},{{/if}}{{/unless}}
                 "publisher": { "@id": "https://spike.sh/#organization" }
             },
             {{#if isTerm}}
@@ -110,6 +111,8 @@
                 "mainEntityOfPage": {{{json pageUrl}}},
                 "image": {{{json ogImage}}},
                 "inLanguage": "en",
+                {{#if datePublished}}"datePublished": {{{json datePublished}}},{{/if}}
+                {{#if dateModified}}"dateModified": {{{json dateModified}}},{{/if}}
                 "about": { "@id": {{{json pageUrl}}} },
                 "author": { "@id": "https://spike.sh/#organization" },
                 "publisher": { "@id": "https://spike.sh/#organization" }
