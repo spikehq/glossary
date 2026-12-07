@@ -14,7 +14,22 @@ function clamp(text, max) {
   return (space > max * 0.6 ? cut.slice(0, space) : cut).replace(/[,;:.\s]+$/, "") + "…";
 }
 
+// The newest term edit stands in for the index page's own modified date.
+function latest(dates) {
+  return Object.values(dates || {})
+    .map((d) => d.modified)
+    .sort()
+    .pop();
+}
+
 module.exports = {
+  // From src/data/termDates.json (git history, see scripts/term-dates.js).
+  datePublished: (data) =>
+    data.term ? (data.termDates[data.page.fileSlug] || {}).published : undefined,
+
+  dateModified: (data) =>
+    data.term ? (data.termDates[data.page.fileSlug] || {}).modified : latest(data.termDates),
+
   isTerm: (data) => Boolean(data.term),
 
   pageUrl: (data) =>

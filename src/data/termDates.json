@@ -1,0 +1,2198 @@
+{
+  "acknowledge-time": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "acknowledge": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "actionable-alert": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "adaptive-response-systems": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "affected-service": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "after-action-review": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "ai-assisted-incident-response": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "ai-driven-root-cause-analysis": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "ai-incident-prediction": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "ai-triage": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "aiops": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "alert-aggregation": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "alert-correlation": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "alert-deduplication": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "alert-enrichment": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "alert-escalation": {
+    "published": "2025-05-19T12:12:26+05:30",
+    "modified": "2025-05-19T12:12:26+05:30"
+  },
+  "alert-fatigue": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "alert-filtering": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "alert-grouping": {
+    "published": "2025-05-19T12:12:26+05:30",
+    "modified": "2025-05-19T12:12:26+05:30"
+  },
+  "alert-management-dashboard": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "alert-noise": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "alert-prioritization": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "alert-routing": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "alert-suppression": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "alert-threshold": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "alert-volume": {
+    "published": "2025-05-19T12:12:26+05:30",
+    "modified": "2025-05-19T12:12:26+05:30"
+  },
+  "alert": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "algorithmic-alert-correlation": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "algorithmic-incident-classification": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "anamoly-based-detection": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "andon-cord": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "anomaly-detection": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "anomaly": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "anticipatory-incident-management": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "asset-management": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "asset": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "assigned-incident": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "asynchronous-communication": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "attack-surface": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "attack-vector": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "audit-log": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "audit-trail": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "audit": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "automated-escalation": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "automated-incident-creation": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "automated-incident-routing": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "automated-notification": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "automated-remediation": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "automated-response": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "automated-severity-assignment": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "automated-status-updates": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "automated-triage-workflow": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "automated-triage": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "automation": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "autonomous-incident-resolution": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "autonomous-remediation": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "backup-responder": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "backup": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "baseline": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "behavioral-analytics": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "bi-directional-integration": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "blackout-period": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "blameless-culture": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "blameless-postmortem": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "blockchain-incident-monitoring": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "bot-assisted-triage": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "bottleneck": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "breach": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "break-fix": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "bridge-automation": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "bridge-call": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "broadcast-notifications": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "bug": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "bulk-alert-management": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "burnout-prevention-algorithms": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "burnout": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "business-continuity-plan-bcp": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "business-continuity": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "business-impact-analysis-bia": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "business-impact-dashboard": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "business-service-intelligence": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "business-service-mapping": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "business-service": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "categorization": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "centralized-dashboard": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "chain-of-command": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "change-management": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "chaos-engineering": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "cloud-native-incident-management": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "cognitive-incident-analysis": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "collaborative-incident-response": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "collaborative-resolution": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "command-and-control": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "command-center": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "command-post": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "compliance": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "computer-security-incident-reponse-team-csirt": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "configurable-workflows": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "configuration-item-ci": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "containerized-recovery": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2026-10-27T14:32:56+05:30"
+  },
+  "containment": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "context-enrichment": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "contextual-intelligence": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "continuous-monitoring": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "continuous-resilience": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "correlation-rules": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "correlation": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "crisis-management": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "critical-incident": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "critical-service": {
+    "published": "2025-05-19T12:12:26+05:30",
+    "modified": "2026-08-13T19:40:54+05:30"
+  },
+  "cross-platform-automation": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "cross-team-coordination": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "custom-incident-fields": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "customer-experience-monitoring": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "customer-impact": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "customer-notification-system": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "cyber-physical-systems-incidents": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2026-08-13T19:40:54+05:30"
+  },
+  "dashboard-customization": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "dashboard": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "data-breach": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "data-driven-incident-response": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "data-loss-prevention-dlp": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "decentralized-monitoring-systems": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "deduplication-rules": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "deduplication": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "dependency-mapping": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "detection-time-mttd": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "diagnosis": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "disaster-recovery-dr": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "disaster-recovery-plan-drp": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "distributed-incident-management": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "downtime": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "dynamic-alert-routing": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "dynamic-escalation-policies": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "dynamic-incident-prediction": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "dynamic-thresholds": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "edge-computing-incident-management": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "elastic-incident-response-teams": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "emergency-change-advisory-board-ecab": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "emergency-change": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "emergency-committee": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "emergency-plan": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "enhanced-monitoring-with-ai-ml": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "enterprise-aiops-solutions": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "enterprise-architect": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "enterprise-architecture-ea": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "enterprise-policies-and-regulations": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "error-budget": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "escalate": {
+    "published": "2025-04-28T12:40:37+05:30",
+    "modified": "2025-04-28T12:40:37+05:30"
+  },
+  "escalation-delay": {
+    "published": "2025-05-19T12:12:26+05:30",
+    "modified": "2025-05-19T12:12:26+05:30"
+  },
+  "escalation-matrix": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "escalation-policy": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "escalation-workflow": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "event-categorization-scheme": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "event-correlation": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "event-deduplication": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "event-driven-automation": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "event-enrichment": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "event-filtering": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "event-management": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "event-monitoring": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "event-record": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "event-review": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "event-routing": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "event-suppression": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "event-trends-and-patterns": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "event": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "external-status-page": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "failure-mode-and-effects-analysis-fmea": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "failure-point": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "false-alarm": {
+    "published": "2025-05-19T12:12:26+05:30",
+    "modified": "2025-05-19T12:12:26+05:30"
+  },
+  "fault-injection-testing-chaos-engineering": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "fault-isolation-dashboard": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "fault-prediction-with-ai-ml": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "fault-tolerance": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "fault-tree-analysis": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "federated-incident-management-systems": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "feedback-loop": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "first-line-support": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "first-responder-assignment": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "first-responder": {
+    "published": "2025-05-19T12:12:26+05:30",
+    "modified": "2025-05-19T12:12:26+05:30"
+  },
+  "fix": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "fixed-asset": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "flexible-escalation-policy": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "flexible-workflows-for-distributed-teams": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "follow-the-sun-schedule": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "follow-up-notification": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "gamification-of-incident-training": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "gap-analysis": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "generative-ai-for-incident-response": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "geo-aware-incident-management": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "geo-distributed-alert-routing": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "global-incident-intelligence-sharing": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "global-incident-response-team": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "global-status-dashboard": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "gold-silver-bronze-command-structure": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "graph-based-dependency-mapping": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "ground-support-unit": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "group-notifications": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "guided-remediation": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "guided-response": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "handover": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "hazard-identification": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "hazard-mitigation": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "health-check": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "health-monitoring-dashboards": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "high-availability": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "high-priority-incident": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "high-severity-alert-routing": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "historical-data-analysis": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "historical-incident-reports": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "hotfix": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "human-error": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "human-in-the-loop-ai-for-incident-response": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "hybrid-cloud-incident-management": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "hybrid-incident-escalation": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "hyperautomation-in-incident-management": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "immediate-resolution": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "impact-analysis-tools-for-incidents": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "incident-categorization": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "incident-closure": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "incident-command-system-ics": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "incident-commander": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "incident-detection": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "incident-escalation": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "incident-identification": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "incident-lifecycle": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "incident-logging": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "incident-management": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "incident-manager": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "incident-model": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "incident-monitoring": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "incident-prediction-with-ai-ml": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "incident-prioritization": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "incident-record": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "incident-report": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "incident-resolution": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "incident-response": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "incident-status-information": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "incident-summary": {
+    "published": "2025-05-19T12:12:26+05:30",
+    "modified": "2025-05-19T12:12:26+05:30"
+  },
+  "incident": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "initial-response": {
+    "published": "2025-05-19T12:12:26+05:30",
+    "modified": "2025-05-19T12:12:26+05:30"
+  },
+  "instant-notifications": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "integrated-aiops-for-proactive-responses": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "integrated-status-pages": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "integration-ecosystem": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "intelligent-alert-routing": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "intelligent-automation-in-incident-management": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "interactive-postmortems": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "internal-status-page": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "jeopardy-management": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "joint-ai-human-response-teams": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "joint-command": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "joint-incident-view": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "joint-information-center-jic": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "journey-mapping-for-incident-response": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "judgement-call": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "jump-host-access": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "just-in-time-alert-routing": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "just-in-time-knowledge-base": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "key-performance-indicators-kpis": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "key-risk-indicators": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "key-stakeholder-notifications": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "knowledge-automation-in-incident-resolution": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "knowledge-base": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "knowledge-centered-postmortems": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "knowledge-graphs-for-incident-correlation": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "knowledge-management": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "known-error-database-kedb": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "known-error": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "latency-alerts": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "latency": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "learning-algorithms-for-root-cause-analysis": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "level-1-support-l1": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "level-2-support-l2": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "level-3-support-l3": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "live-incident-updates": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "log-analysis": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "log-based-anomaly-detection": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "log-monitoring": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "logging": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "low-code-incident-automation": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "machine-learning-for-incident-prediction": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "machine-learning-for-root-cause-analysis": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "maintenance-mode": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "major-incident": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-05-02T16:41:14+05:30"
+  },
+  "manual-escalation": {
+    "published": "2025-05-19T12:12:26+05:30",
+    "modified": "2025-05-19T12:12:26+05:30"
+  },
+  "mean-time-between-failures-mtbf": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "mean-time-to-acknowledge-mtta": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "mean-time-to-detect-mttd": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "mean-time-to-diagnose-mttd": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "mean-time-to-recovery-mttr": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "mean-time-to-resolve-mttr": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "metrics-dashboard": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "microservices-monitoring": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "mobile-alerts": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "mobile-first-incident-response": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "monitoring-system": {
+    "published": "2025-05-19T12:12:26+05:30",
+    "modified": "2025-05-19T12:12:26+05:30"
+  },
+  "monitoring": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "monkey-patching": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "multi-channel-notifications": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "multi-cloud-incident-management": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "multi-factor-authentication": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "mutual-aid-agreement": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "national-incident-management-system-nims": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "natural-language-processing-for-incident-analysis": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "network-dependency-mapping": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "network-latency": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-30T23:52:27+05:30"
+  },
+  "network-monitoring": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "network-operations-center-noc": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "network-outage": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "network-resilience-automation": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "neural-network-monitoring": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "noise-reduction": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "non-compliance": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "non-conformance": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "non-critical-incident": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-30T23:52:27+05:30"
+  },
+  "normal-operations": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "notification-escalation": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "notification-protocol": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "notification-routing": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "notification-templates": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "notification": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "observability-driven-incident-response": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "observability-integration": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "observability": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "on-call-shift": {
+    "published": "2025-05-19T12:12:26+05:30",
+    "modified": "2025-05-19T12:12:26+05:30"
+  },
+  "oncall-calendar": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "oncall-engineer": {
+    "published": "2025-05-19T12:12:26+05:30",
+    "modified": "2026-08-21T16:40:42+05:30"
+  },
+  "oncall-load-distribution": {
+    "published": "2025-05-19T12:12:26+05:30",
+    "modified": "2025-05-19T12:12:26+05:30"
+  },
+  "oncall-load": {
+    "published": "2025-05-19T12:12:26+05:30",
+    "modified": "2026-08-21T16:40:42+05:30"
+  },
+  "oncall-management": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "oncall-override": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "oncall-responder": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "oncall-rotation": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "oncall-schedule": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "oncall": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "open-telemetry": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "operational-analytics": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "operational-dashboard": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "operational-intelligence": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "operational-maturity-om": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "operational-readiness": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "operational-resilience": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "operations-bridge": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "operations-lead": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "operations": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "outage-tracking": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "outage": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "outcome-based-incident-management": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "p0-priority-zero": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "p1-priority-one": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "p2-priority-two": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "p3-priority-three": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "p4-priority-four": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "phone-call-notifications": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "platform-engineering": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "platform-integration": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "playbook": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "post-incident-review-pir": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "postmortem-templates": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "postmortem": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "predictable-pricing": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "predictive-analytics": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "preventive-action": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "preventive-intelligence": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "primary-responder": {
+    "published": "2025-05-19T12:12:26+05:30",
+    "modified": "2025-05-19T12:12:26+05:30"
+  },
+  "priority-automation": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "priority-detection": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "priority-matrix": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "priority": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "proactive-alerts": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "proactive-incident-response": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "proactive-monitoring": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "proactive-response": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "problem-management": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "problem-record": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "process-automation": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "production-environment": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "quality-assurance": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "quality-control": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "quality-management-system-qms": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "quantitative-analysis": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "quantitative-incident-analytics": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "quantitative-risk-assessment-qra": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "quantum-computing-security-incidents": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "quantum-resistant-encryption": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "query-builder": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "queue-management": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "queue-prioritization": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "queue": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "quick-actions": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "quick-reponse": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "real-time-alerts": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "real-time-collaboration-tools": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "recovery-plan": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "recovery-point-objective-rpo": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "recovery-time-objective-rto": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "recovery": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "release-management": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "remote-incident-response": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "resilience-engineering": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "resilience": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "resolution-time": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "resolution-tracking": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "resolve": {
+    "published": "2025-04-28T12:40:37+05:30",
+    "modified": "2025-04-28T12:40:37+05:30"
+  },
+  "response-automation": {
+    "published": "2025-05-02T18:50:30+05:30",
+    "modified": "2025-05-02T18:50:30+05:30"
+  },
+  "response-time": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "risk-analysis": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "risk-management": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "risk-prediction-with-ai": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "risk-register": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "robotic-process-automation-rpa": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "role-based-access-control": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "root-cause-analysis-rca": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "root-cause": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "runbook": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "scheduled-maintenance": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "secondary-responder": {
+    "published": "2025-05-19T12:12:26+05:30",
+    "modified": "2025-05-19T12:12:26+05:30"
+  },
+  "security-incident-response": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "security-incident": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "self-healing-incident": {
+    "published": "2025-05-19T12:12:26+05:30",
+    "modified": "2025-05-19T12:12:26+05:30"
+  },
+  "self-healing-systems": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "sentiment-analysis-for-customer-impact": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "server-incident-management": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "service-degradation": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "service-dependency-visualization": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "service-desk": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "service-impact": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "service-level-agreement-sla": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "service-level-indicator-sli": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "service-level-objective-slo": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "service-mapping-dashboard": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "service-mapping": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "service-mesh-observability": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "service-owner": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "service-restoration": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "service": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "severity-automation": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "severity": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "shadow-on-call-rotation": {
+    "published": "2025-05-19T12:12:26+05:30",
+    "modified": "2025-05-19T12:12:26+05:30"
+  },
+  "single-point-of-failure-spof": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "single-point-of-failure": {
+    "published": "2025-05-19T12:12:26+05:30",
+    "modified": "2025-05-19T12:12:26+05:30"
+  },
+  "site-reliability-engineering-sre": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "sre-as-a-service": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "stakeholder": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "standard-operating-procedure": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "status-page": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "support-tier": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "suppression-rules": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "swarming": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "synthetic-monitoring": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "system-failure": {
+    "published": "2025-05-19T12:12:26+05:30",
+    "modified": "2025-05-19T12:12:26+05:30"
+  },
+  "system-outage": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "teams-multi-management": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "technical-debt": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "technical-support": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "telemetry-based-incident-detection": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "template-library": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "threat-and-error-management": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "threat-intelligence": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "threat-management": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "threat": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "threshold": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "ticket-automation": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "ticket-management": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "ticket": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "tier-1-2-3-support": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "time-to-acknowledge": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "time-to-detect": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "time-to-resolution": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "time-to-respond": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "timeline-view": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "total-cost-of-ownership-tco": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "triage-automation": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "triage": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "trigger": {
+    "published": "2025-04-28T12:40:37+05:30",
+    "modified": "2025-04-28T12:40:37+05:30"
+  },
+  "troubleshooting": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "unified-aiops": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "unified-communications": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "unified-monitoring": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "unified-observability": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "unplanned-downtime": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "unplanned-maintenance": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "unresolved-incident": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "uptime-percentage": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "uptime-sla": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "uptime": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "urgency-classification": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "user-experience-monitoring": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "user-experience": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "user-impact": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "user-management": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "user-permissions": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "value-stream-incident-analysis": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "vendor-incident": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "vendor-management": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "version-control": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "vip-alert-routing": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "virtual-incident-command-center": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "virtual-reality-incident-response": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "virtual-responder": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "virtual-response-team": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "virtual-war-room": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "visibility-controls": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "visibility": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "visualization-dashboard": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "voice-activated-incident-management": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "voice-alert-configuration": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "voice-communication": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "vulnerability-management": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "vulnerability-prediction": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "vulnerability": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "war-room": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "warm-standby": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "warning": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "waterfall-method": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "web3-incident-management": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "webhook": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "weekly-incident-reports": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "weekly-rotation": {
+    "published": "2025-05-19T12:12:26+05:30",
+    "modified": "2025-05-19T12:12:26+05:30"
+  },
+  "well-being-features": {
+    "published": "2025-05-19T12:12:26+05:30",
+    "modified": "2025-05-19T12:12:26+05:30"
+  },
+  "widespread-outage": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "work-log": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "workflow-automation": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "workflow-builder": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "workflow-engine": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "workflow-intelligence": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "workflow-orchestration": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "workflow-template": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "workload-management": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "x-team-cross-functional-team": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "xops-cross-operational-practices": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "xss-cross-site-scripting": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "yearly-incident-review": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "yearly-incident-trends": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "yearly-maintenance-window": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "yoy-year-over-year-incident-analysis": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "zero-day-vulnerability": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "zero-downtime": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "zero-latency-detection": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "zero-noise-alerting": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "zero-ops": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "zero-touch-automation": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "zero-trust-architecture-zta": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "zero-trust-security": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "zombie-server": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "zone-based-recovery": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  },
+  "zone-based-routing": {
+    "published": "2025-04-24T12:30:55+05:30",
+    "modified": "2025-04-25T22:00:55+05:30"
+  }
+}

@@ -13,7 +13,8 @@
     "lighthouse": "node scripts/lighthouse.js",
     "smoke": "node scripts/smoke.js",
     "screenshots": "node scripts/screenshots.js",
-    "clean": "node -e \"require('fs').rmSync('_site',{recursive:true,force:true})\""
+    "clean": "node -e \"require('fs').rmSync('_site',{recursive:true,force:true})\"",
+    "dates": "node scripts/term-dates.js"
   },
   "keywords": [
     "glossary",
