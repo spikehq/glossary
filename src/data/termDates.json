@@ -25,7 +25,7 @@
   },
   "ai-assisted-incident-response": {
     "published": "2025-04-24T12:30:55+05:30",
-    "modified": "2025-04-25T22:00:55+05:30"
+    "modified": "2026-12-16T02:01:23+05:30"
   },
   "ai-driven-root-cause-analysis": {
     "published": "2025-04-24T12:30:55+05:30",
@@ -93,7 +93,7 @@
   },
   "alert-suppression": {
     "published": "2025-04-24T12:30:55+05:30",
-    "modified": "2025-04-25T22:00:55+05:30"
+    "modified": "2026-12-16T02:01:23+05:30"
   },
   "alert-threshold": {
     "published": "2025-04-24T12:30:55+05:30",
@@ -193,7 +193,7 @@
   },
   "automated-response": {
     "published": "2025-04-24T12:30:55+05:30",
-    "modified": "2025-04-25T22:00:55+05:30"
+    "modified": "2026-12-16T02:01:23+05:30"
   },
   "automated-severity-assignment": {
     "published": "2025-04-24T12:30:55+05:30",
@@ -245,7 +245,7 @@
   },
   "blackout-period": {
     "published": "2025-04-24T12:30:55+05:30",
-    "modified": "2025-04-25T22:00:55+05:30"
+    "modified": "2026-12-16T02:01:23+05:30"
   },
   "blameless-culture": {
     "published": "2025-04-24T12:30:55+05:30",
@@ -305,7 +305,7 @@
   },
   "business-continuity-plan-bcp": {
     "published": "2025-04-24T12:30:55+05:30",
-    "modified": "2025-04-25T22:00:55+05:30"
+    "modified": "2026-12-16T02:01:23+05:30"
   },
   "business-continuity": {
     "published": "2025-04-24T12:30:55+05:30",
@@ -429,7 +429,7 @@
   },
   "crisis-management": {
     "published": "2025-04-24T12:30:55+05:30",
-    "modified": "2025-04-25T22:00:55+05:30"
+    "modified": "2026-12-16T02:01:23+05:30"
   },
   "critical-incident": {
     "published": "2025-04-24T12:30:55+05:30",
@@ -457,7 +457,7 @@
   },
   "customer-impact": {
     "published": "2025-04-24T12:30:55+05:30",
-    "modified": "2025-04-25T22:00:55+05:30"
+    "modified": "2026-12-16T02:01:23+05:30"
   },
   "customer-notification-system": {
     "published": "2025-04-24T12:30:55+05:30",
@@ -557,7 +557,7 @@
   },
   "emergency-change": {
     "published": "2025-04-24T12:30:55+05:30",
-    "modified": "2025-04-25T22:00:55+05:30"
+    "modified": "2026-12-16T02:01:23+05:30"
   },
   "emergency-committee": {
     "published": "2025-04-24T12:30:55+05:30",
@@ -781,7 +781,7 @@
   },
   "gold-silver-bronze-command-structure": {
     "published": "2025-04-24T12:30:55+05:30",
-    "modified": "2025-04-25T22:00:55+05:30"
+    "modified": "2026-12-16T02:01:23+05:30"
   },
   "graph-based-dependency-mapping": {
     "published": "2025-04-24T12:30:55+05:30",
@@ -893,7 +893,7 @@
   },
   "incident-detection": {
     "published": "2025-04-24T12:30:55+05:30",
-    "modified": "2025-04-25T22:00:55+05:30"
+    "modified": "2026-12-16T02:01:23+05:30"
   },
   "incident-escalation": {
     "published": "2025-04-24T12:30:55+05:30",
@@ -909,7 +909,7 @@
   },
   "incident-logging": {
     "published": "2025-04-24T12:30:55+05:30",
-    "modified": "2025-04-25T22:00:55+05:30"
+    "modified": "2026-12-16T02:01:23+05:30"
   },
   "incident-management": {
     "published": "2025-04-24T12:30:55+05:30",
@@ -1237,7 +1237,7 @@
   },
   "network-operations-center-noc": {
     "published": "2025-04-24T12:30:55+05:30",
-    "modified": "2025-04-25T22:00:55+05:30"
+    "modified": "2026-12-16T02:01:23+05:30"
   },
   "network-outage": {
     "published": "2025-04-24T12:30:55+05:30",
@@ -1325,7 +1325,7 @@
   },
   "oncall-management": {
     "published": "2025-04-24T12:30:55+05:30",
-    "modified": "2025-04-25T22:00:55+05:30"
+    "modified": "2026-12-16T02:01:23+05:30"
   },
   "oncall-override": {
     "published": "2025-04-24T12:30:55+05:30",
@@ -1417,7 +1417,7 @@
   },
   "p4-priority-four": {
     "published": "2025-04-24T12:30:55+05:30",
-    "modified": "2025-04-25T22:00:55+05:30"
+    "modified": "2026-12-16T02:01:23+05:30"
   },
   "phone-call-notifications": {
     "published": "2025-04-24T12:30:55+05:30",
@@ -1765,7 +1765,7 @@
   },
   "single-point-of-failure-spof": {
     "published": "2025-04-24T12:30:55+05:30",
-    "modified": "2025-04-25T22:00:55+05:30"
+    "modified": "2026-12-16T02:01:23+05:30"
   },
   "site-reliability-engineering-sre": {
     "published": "2025-04-24T12:30:55+05:30",
