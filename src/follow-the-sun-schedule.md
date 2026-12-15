@@ -16,10 +16,10 @@ A global financial services company maintains incident response teams in London,
 
 ## How To Create Follow-the-Sun Schedule With Spike
 
-- Add all your teams and users in Spike, organizing them by time zone.
-- Set up on-call rotations for each region using Spike’s schedule builder.
-- Define handoff times so coverage passes smoothly between teams.
-- Use Spike’s calendar view to spot overlaps or gaps in coverage.
-- Customize notifications so only the active on-call team gets alerts.
+- Create one on-call schedule with a layer for each region.
+- Add the people in that region to its layer.
+- Use time-of-day slots so each layer covers its own working hours, such as three 8-hour windows.
+- Check the calendar for gaps before you save.
+- Add the schedule to an escalation policy so alerts reach whoever is on call.
 
-Build your global, always-on incident response with Spike—set up your follow-the-sun schedule in minutes at [Spike](https://app.spike.sh/signup).
+Read more about [layers in on-call schedules](https://docs.spike.sh/oncall-schedules/introduction-to-layers-in-on-call-schedules). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

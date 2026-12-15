@@ -16,7 +16,9 @@ When a system outage affects a Fortune 500 client, VIP Alert Routing automatical
 
 ## How To Do It With Spike
 
-- Create custom routing rules in Spike based on VIP client tags or alert keywords.
-- Direct high-priority alerts to specific teams or experts for rapid response.
+- Create an alert routing rule that looks for the customer name in the incident title or details.
+- Mark matching incidents as P1.
+- Load an escalation policy that alerts your senior responders by phone call.
+- Send the incident to a dedicated team if you have one for key accounts.
 
-Implement VIP Alert Routing in Spike and prioritize your most critical incidents effectively—sign up at [Spike](https://app.spike.sh/signup) today.
+Read more about [alert routing rules](https://docs.spike.sh/alerts/alert-rules). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

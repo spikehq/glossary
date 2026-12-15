@@ -16,8 +16,9 @@ Instead of generating 50 separate alerts when a server cluster experiences issue
 
 ## How To Reduce Noise With Spike
 
-- Spike groups related alerts into a single incident, so you see less clutter.
-- It suppresses duplicate notifications, keeping only the first alert visible.
-- You can set filters to mute known false positives in just a few clicks.
+- Repeats of the same incident are grouped under the open one and do not send new alerts.
+- An alert routing rule can ignore known false positives.
+- You can mute an incident for a set time if you already know about it.
+- Resolve by Timer closes incidents that clear up on their own.
 
-Cut the noise and help your team focus on real issues—start with [Spike](https://app.spike.sh/signup) today.
+Read more about [how Spike groups incidents](https://docs.spike.sh/incidents/grouping-incidents). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

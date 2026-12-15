@@ -12,10 +12,9 @@ Supporting well-being helps reduce burnout and keeps teams alert during incident
 
 ## How To Implement Well-Being Features With Spike
 
-- Enable Cooldown mode after handling incidents to prevent alert overload during recovery
-- Use Deep Work mode when you need focused time-only critical alerts will reach you
-- Activate Out of Office mode when unavailable so alerts route to other team members
-- Set up these modes with one click in your Spike profile or mobile app
-- Schedule these modes in advance for planned focus time or time off
+- Out of office stops your alerts for the dates you choose.
+- Your on-call shifts can stay as they are, go to one colleague, or pass to the next person in the rotation.
+- Office hours settings let you pick different alert channels for work time and personal time.
+- Shift reminders tell you about a shift up to four weeks ahead.
 
-Protect your team from burnout while maintaining reliable incident response—try Spike's well-being features with [Spike](https://app.spike.sh/signup).
+Read more about [Out of office in Spike](https://docs.spike.sh/alerts/personal-alerts-management/out-of-office). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

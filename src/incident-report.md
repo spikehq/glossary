@@ -16,9 +16,9 @@ Following a service outage, a team creates a report detailing the root cause (ne
 
 ## How To Create Incident Report With Spike
 
-- Go to the incident you want to report on
-- Click “Add Resolution Note” to document what happened and how you fixed it
-- Use the notes and comments section to add root cause, impact, and lessons learned
-- Spike keeps a timeline of all actions, so your report is always complete
+- Open the incident and add a resolution note with what happened and how it was fixed.
+- Use notes for the cause, impact, and lessons learned.
+- The activity log shows every action with its time, which helps when you write the timeline.
+- You can share the incident as a public link if sharing is turned on for your organisation.
 
-Create your first incident report in [Spike](https://app.spike.sh/signup) and make post-incident reviews simple for your team.
+Read more about [incident statuses](https://docs.spike.sh/incidents/incident-statuses). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

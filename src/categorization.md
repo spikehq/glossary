@@ -16,10 +16,9 @@ An e-commerce company categorizes incidents as P1 (complete service outage), P2 
 
 ## How To Categorize Incidents With Spike
 
-- Assign incident types and priorities in Spike as soon as an alert comes in.
-- Use tags to label incidents by system, service, or environment.
-- Set up automation to categorize incidents based on keywords in the payload.
-- Categorized incidents help teams filter, search, and report on trends quickly.
-- Teams can tailor workflows and notifications by category, making response more focused.
+- Every incident belongs to a service such as "Payments API". This shows which area is affected.
+- Priority runs from P1 to P5 and severity from SEV1 to SEV3.
+- Alert routing rules can set both from keywords in the incident title or details.
+- A rule can also load a different escalation policy for each category.
 
-Start categorizing incidents in [Spike](https://app.spike.sh/signup) today.
+Read more about [priority and severity in Spike](https://docs.spike.sh/incidents/priority-and-severity). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

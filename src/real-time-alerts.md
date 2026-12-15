@@ -16,9 +16,9 @@ A payment processing system sends real-time alerts when transaction success rate
 
 ## How To Implement Real-Time Alerts With Spike
 
-- Connect your monitoring tools to Spike using built-in integrations
-- Set alert rules to trigger incidents instantly on key events
-- Choose how you want to get alerts: phone call, SMS, Slack, or email
-- Add your team so everyone sees critical alerts as soon as they happen
+- Connect your monitoring tools with 180+ integrations or a webhook.
+- Spike creates an incident as soon as an alert comes in.
+- The escalation policy alerts your team by phone call, SMS, Slack, email, and other channels.
+- Alert routing rules can change the policy or set the priority before anyone is alerted.
 
-Ready to speed up your incident response? Set up real-time alerts in [Spike](https://app.spike.sh/signup) now.
+Read more about [escalation policies](https://docs.spike.sh/escalations/introduction-to-escalations). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

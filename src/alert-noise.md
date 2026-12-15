@@ -12,10 +12,9 @@ A monitoring system sends 50 separate alerts when a server experiences high CPU 
 
 ## How To Reduce Alert Noise With Spike
 
-- Spike automatically rate-limits duplicate incidents to just 1 per minute, cutting down excessive notifications.
-- The platform suppresses duplicate incidents while ensuring you never miss the initial alert.
-- Spike intelligently parses incident payloads into human-readable formats to identify and manage duplicates.
-- You'll receive admin email notifications when rate limiting is applied, keeping you informed without overwhelming you.
-- Rate limiting applies only to specific duplicate incidents, not entire integrations, so critical unique alerts still come through.
+- Repeat incidents are grouped under the open incident and do not send new alerts.
+- If the same incident triggers 20 or more times within 60 seconds, Spike rate-limits it for one minute.
+- Admins get an email when rate limiting starts.
+- Other incidents on the same integration keep triggering as normal.
 
-Start reducing alert noise today and focus on what really matters with [Spike](https://app.spike.sh/signup).
+Read more about [rate limiting in Spike](https://docs.spike.sh/incidents/rate-limiting-on-duplicate-incidents). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

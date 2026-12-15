@@ -16,9 +16,9 @@ A database failure runbook includes steps to verify the outage, check for recent
 
 ## How To Create Runbook With Spike
 
-- Open the Incidents or Runbooks page in Spike and click "Create Runbook"
-- Add a title, summary, and step-by-step instructions in plain language
-- Save your runbook to make it instantly available during incidents
-- Link the runbook to specific alerts so your team can find it fast
+- Keep the runbook in the tool your team already uses, such as Notion or Confluence.
+- Create a Playbook with the "Add links" action to attach the runbook to matching incidents.
+- Set conditions so each type of incident gets the right link.
+- Add other steps the runbook starts with, such as adding responders or starting a war room.
 
-Make incident response easier—start building your first runbook with [Spike](https://app.spike.sh/signup).
+Read more about [actions in Playbooks](https://docs.spike.sh/playbooks/actions-in-playbooks). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

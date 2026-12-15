@@ -16,9 +16,9 @@ A system outage affecting all users automatically receives a "Critical" severity
 
 ## How To Implement Automated Severity Assignment With Spike
 
-- Set up rules in Spike to auto-assign severity based on incident payload and custom filters.
-- Use keywords, metrics, or tags to trigger severity levels for each alert.
-- Spike updates the incident status and priority without manual input.
-- You can tune these rules anytime to match changes in your environment.
+- Create an alert routing rule that marks an incident as SEV1, SEV2, or SEV3.
+- Conditions can use the incident title, a value in the details, or how often it has repeated.
+- Integrations such as Azure send severity with the alert. Spike reads it and sets it on the incident.
+- Playbooks can set severity too.
 
-Boost your incident response by trying automated severity assignment in [Spike](https://app.spike.sh/signup).
+Read more about [priority and severity in Spike](https://docs.spike.sh/incidents/priority-and-severity). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

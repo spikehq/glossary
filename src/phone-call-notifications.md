@@ -16,8 +16,9 @@ When a payment processing system fails at 2 AM, the incident management platform
 
 ## How To Implement Phone Call Notifications With Spike
 
-- Go to your team settings in Spike and add phone numbers for your on-call responders
-- Choose “Phone Call” as a notification method in your on-call schedules or escalation policies
-- Spike calls team members during critical incidents and asks for acknowledgment
+- Each person adds and verifies their own phone number in their profile settings.
+- Add phone calls to a level in your escalation policy.
+- Spike calls when an incident triggers. Press 4 to acknowledge, 6 to resolve, or 9 to escalate.
+- Phone calls also work for an on-call schedule, so the call goes to whoever is on call.
 
-Set up phone call notifications in [Spike](https://app.spike.sh/signup) and never miss a critical alert, day or night.
+Read more about [phone alerts](https://docs.spike.sh/alerts/phone). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

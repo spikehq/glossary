@@ -16,9 +16,9 @@ A server sends "high CPU" alerts every minute while a problem persists. Instead 
 
 ## How To Implement Alert Deduplication With Spike
 
-- Spike groups repeated alerts from the same source into one incident.
-- Incoming alerts update the existing incident with new details, not create a flood.
-- You can adjust deduplication rules to match alert sources and payloads.
-- No need to worry about missing any updates. Spike keeps a full history inside the incident.
+- Spike checks for an open incident before it creates a new one.
+- Repeats are logged under the open incident and do not send new alerts.
+- Each repeat is recorded with its time, so the history is complete.
+- If the same incident triggers 20 or more times within 60 seconds, Spike rate-limits it for one minute.
 
-Cut down redundant alerts and keep your incident queue clear—try deduplication with [Spike](https://app.spike.sh/signup).
+Read more about [how Spike groups incidents](https://docs.spike.sh/incidents/grouping-incidents). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

@@ -16,9 +16,9 @@ During a network outage, 25 alerts fire from different systems. Instead of addre
 
 ## How To Implement Bulk Alert Management With Spike
 
-- Select multiple incidents at once from the Spike dashboard.
-- Change their status, assign team members, or merge related alerts with just a few clicks.
-- Use filters to group similar incidents for bulk actions.
-- Handle a surge of alerts faster and keep your team focused on solving the real problem.
+- Select several incidents with the checkboxes on the incidents page.
+- Acknowledge or resolve all of them at once.
+- Priority, severity, mute, and responders can also be changed in bulk.
+- Filters and the Command+K menu help you get through a long list faster.
 
-Cut your incident response time in half—start managing alerts in bulk with [Spike](https://app.spike.sh/signup).
+Read more about [changing status in bulk](https://docs.spike.sh/incidents/how-to-change-incident-status). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

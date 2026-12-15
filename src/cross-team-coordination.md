@@ -16,10 +16,10 @@ A customer-facing application experiences performance issues. The incident requi
 
 ## How To Implement Cross-Team Coordination With Spike
 
-- Spike lets you assign incidents to different teams or people with just a click.
-- Use comments to keep everyone updated right in the incident timeline.
-- Add stakeholders to incidents so they receive updates and can follow progress.
-- Spike connects with Slack and other chat tools to keep cross-team conversations in one place.
-- You can set up custom roles and permissions, making sure each team sees the right incidents.
+- Add or remove responders on an incident, or reassign it to someone else.
+- An alert routing rule can send an incident from one team to another.
+- Notes keep updates on the incident, and @name notifies a teammate.
+- Incident channels in Slack bring people from different teams into one place.
+- Custom roles control what each person can view and edit.
 
-Boost teamwork and speed up incident resolution—bring all your teams together in [Spike](https://app.spike.sh/signup).
+Read more about [reassigning incidents](https://docs.spike.sh/incidents/reassign-incidents). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

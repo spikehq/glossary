@@ -16,10 +16,10 @@ A DevOps team uses an on-call calendar that syncs with their personal Google Cal
 
 ## How To Create On-Call Calendar With Spike
 
-- Set up your team in Spike and go to the On-Call tab.
-- Add members to your on-call rotation and set shift timings.
-- Publish the schedule so the team can view it anytime.
-- Sync Spike's on-call calendar with Google Calendar or Outlook for personal visibility.
-- Members get alerts before their shifts start.
+- Go to the On-call section and create a schedule with your team members.
+- Choose the rotation and the handoff time.
+- See who is on call in month, week, or day view.
+- Sync shifts with Google Calendar, Apple Calendar, or Outlook.
+- Set shift reminders so people know before their shift starts.
 
-Try Spike to keep your on-call schedule clear and your team prepared—[set up your first on-call calendar](https://app.spike.sh/signup) in minutes.
+Read more about [calendar sync](https://docs.spike.sh/oncall-schedules/calendar-sync-for-oncall). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

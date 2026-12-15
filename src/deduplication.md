@@ -16,9 +16,9 @@ A server failure triggers alerts from five different monitoring systems. Instead
 
 ## How To Implement Deduplication With Spike
 
-- Spike matches incoming incidents using unique keys or custom rules you set.
-- It groups duplicate alerts into a single incident, so your team sees only one notification.
-- You can review all related events in the incident timeline for full context.
-- Spike supports deduplication for all major monitoring tools and custom integrations.
+- Spike checks for an open incident before it creates a new one.
+- The same incident is added to the open one, and the repeat count goes up.
+- You can see when it first triggered, when it last triggered, and every repeat in between.
+- This works the same way across integrations.
 
-Cut down on noise and keep your team focused—try deduplication in [Spike](https://app.spike.sh/signup) today.
+Read more about [how Spike groups incidents](https://docs.spike.sh/incidents/grouping-incidents). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

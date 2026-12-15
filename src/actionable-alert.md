@@ -16,9 +16,9 @@ Instead of a vague alert like "Database Error," an actionable alert would read: 
 
 ## How To Implement Actionable Alert With Spike
 
-- Spike lets you use custom fields in incident payloads to add details like severity, impacted services, and recommended actions.
-- You can set up templates so alerts include all key info every time.
-- Integrate your monitoring tools with Spike to pass context and remediation steps directly into incident notifications.
-- Use tags and metadata to highlight root causes or suggested first steps.
+- Title Remapper rewrites incident titles with details from the payload, such as the service or environment name.
+- Priority and severity show how urgent the incident is.
+- Playbooks can add links to an incident, such as a runbook or a deploy pipeline.
+- The full payload stays on the incident page for anyone who needs more detail.
 
-Make your alerts more useful—start sending actionable notifications with [Spike](https://app.spike.sh/signup).
+Read more about [Title Remapper](https://docs.spike.sh/alerts/title-remapper). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

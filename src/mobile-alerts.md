@@ -16,9 +16,9 @@ An e-commerce company's payment processing service experiences an error at 2 AM.
 
 ## How To Implement Mobile Alerts With Spike
 
-- Download the Spike mobile app for iOS or Android.
-- Log in with your Spike account.
-- Enable push notifications in the app settings.
-- Link your monitoring tools to Spike to start receiving alerts on your phone.
+- Download the Spike app for iOS or Android and log in.
+- Allow notifications on your phone.
+- Add mobile app alerts to your escalation policy.
+- Turn on critical alerts in the app settings to hear them even when your phone is on mute.
 
-Get started with real-time mobile alerts on [Spike](https://app.spike.sh/signup) and never miss a critical incident, no matter where you are.
+Read more about [mobile app alerts](https://docs.spike.sh/alerts/mobile-app-alerts). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

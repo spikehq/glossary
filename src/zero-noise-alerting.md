@@ -16,8 +16,9 @@ A financial services company implemented Zero-Noise Alerting after suffering mul
 
 ## How To Implement Zero-Noise Alerting With Spike
 
-- Use Spike's alert filtering to focus on high-priority incidents
-- Customize detection rules to eliminate unnecessary alerts
-- Monitor and adjust detection setups based on feedback
+- Repeats of the same incident are grouped and do not send new alerts.
+- Alert routing rules can ignore incidents that never need action.
+- Low-priority incidents can go to a policy that uses chat or email only.
+- Resolve by Timer closes incidents that clear up on their own.
 
-Start achieving zero-noise alerting today and boost your team's incident response with [Spike](https://app.spike.sh/signup).
+Read more about [alert routing rules](https://docs.spike.sh/alerts/alert-rules). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

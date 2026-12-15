@@ -16,8 +16,10 @@ An IT company reviews all major outages from the past year. They discover that 6
 
 ## How To Implement Yearly Incident Review With Spike
 
-- Use Spike's analytics to compile incident data from the past year
-- Identify patterns and trends in incident types and response times
-- Review Spike's incident reports to refine your response strategies
+- Connect Spike's MCP server to an AI assistant such as Claude or ChatGPT.
+- Ask for total incidents, MTTA, and MTTR for the past year.
+- Ask which integrations caused the highest number of incidents.
+- Download the on-call shift report to see how on-call time was shared.
+- Read the resolution notes on the biggest incidents.
 
-Streamline your yearly incident reviews with [Spike](https://app.spike.sh/signup) and plan for a stronger tomorrow.
+Read more about [Spike's MCP server](https://docs.spike.sh/mcp/remote-mcp-server). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

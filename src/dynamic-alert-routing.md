@@ -16,10 +16,10 @@ When a database alert triggers during business hours, it routes to the database 
 
 ## How To Implement Dynamic Alert Routing With Spike
 
-- Set up routing rules in Spike based on alert source, severity, time, or custom tags.
-- Assign alerts to specific teams or individuals, so the right people get notified.
-- Use Spike’s on-call schedules to change routing as shifts change.
-- Create escalation rules to alert backup responders if the first person doesn’t respond.
-- Adjust routing rules anytime from the web dashboard without downtime.
+- Create alert routing rules with conditions such as title, details, severity, time of day, or day of the week.
+- Load a different escalation policy when the conditions match.
+- Add an on-call schedule to the policy so alerts follow whoever is on call.
+- Set a wait time at each level so a backup is alerted if the first person does not respond.
+- Up to five rulesets can apply to one incident.
 
-Route alerts where they matter most. Try dynamic alert routing now with [Spike](https://app.spike.sh/signup).
+Read more about [alert routing rules](https://docs.spike.sh/alerts/alert-rules). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

@@ -16,10 +16,9 @@ A database error automatically routes to the database team, while a network conn
 
 ## How To Implement Automated Incident Routing With Spike
 
-- Set up teams in Spike for each functional group, like database or network.
-- Create routing rules based on alert source, severity, or custom tags.
-- Use Spike’s incident rules to send each alert to the right team automatically.
-- Fine-tune who gets notified by linking alerts to specific on-call schedules.
-- Review and adjust rules as your team or systems evolve.
+- Create an alert routing rule with conditions on the incident title, details, priority, or severity.
+- Turn on "Route to other team" to send matching incidents to the right team.
+- A rule can also move an incident to a different integration or load another escalation policy.
+- Add an on-call schedule to the policy so the alert reaches whoever is on call.
 
-Route incidents to the right team every time—set up automated routing with [Spike](https://app.spike.sh/signup) today.
+Read more about [alert routing rules](https://docs.spike.sh/alerts/alert-rules). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

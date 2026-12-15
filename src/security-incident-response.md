@@ -16,9 +16,9 @@ A company detects unauthorized access to its customer database. The incident res
 
 ## How To Implement Security Incident Response With Spike
 
-- Use Spike to set up response plans for different security threats
-- Assign incidents to on-call security or IT teams in real time
-- Track progress with incident timelines and shared notes
-- Send automatic updates to stakeholders as the response unfolds
+- Create a Playbook for security alerts that sets the priority and adds the security team.
+- Use an outbound webhook step to trigger your own isolation scripts.
+- Send security incidents to a separate team with an alert routing rule.
+- Keep findings in notes, and use the activity log to see who did what and when.
 
-Protect your business from threats—start building your security incident response process in [Spike](https://app.spike.sh/signup) today.
+Read more about [Playbooks](https://docs.spike.sh/playbooks/introduction-to-playbooks). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

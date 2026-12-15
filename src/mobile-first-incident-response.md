@@ -16,9 +16,10 @@ When a critical database failure occurs at 2 AM, the on-call engineer receives a
 
 ## How To Implement Mobile-first Incident Response With Spike
 
-- Download the Spike mobile app for iOS or Android
-- Get instant push notifications for critical incidents, no matter where you are
-- Acknowledge, assign, and resolve incidents directly from your phone
-- Join call bridges or send updates to your team without switching devices
+- Download the Spike app for iOS or Android.
+- Get a push alert when an incident triggers.
+- Acknowledge or resolve the incident from your phone.
+- Critical alerts break through Do Not Disturb.
+- Phone alerts work without the app too: press 4 to acknowledge, 6 to resolve, or 9 to escalate.
 
-Take control of incidents from anywhere with [Spike](https://app.spike.sh/signup). Get started today.
+Read more about [mobile app alerts](https://docs.spike.sh/alerts/mobile-app-alerts). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

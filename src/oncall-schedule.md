@@ -16,9 +16,11 @@ A cloud infrastructure team implements a weekly rotation where each engineer ser
 
 ## How To Create On-Call Schedule With Spike
 
-- Add your team members in Spike
-- Set up a new on-call schedule and pick rotation type—daily, weekly, or custom
-- Assign primary and backup roles with simple drag-and-drop
-- Block out holidays and let team members swap shifts when needed
+- Go to the On-call section and click "New schedule".
+- Add team members in the order they should rotate.
+- Choose a daily, weekly, or custom rotation and set the handoff time.
+- Add layers for weekends, nights, or other regions.
+- Use an override when someone needs cover for a shift.
+- Add the schedule to an escalation policy so alerts reach the person on call.
 
-Make on-call simple for your team—create your on-call schedule in [Spike](https://app.spike.sh/signup) now.
+Read more about [on-call schedules](https://docs.spike.sh/oncall-schedules/create-on-call-schedule). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

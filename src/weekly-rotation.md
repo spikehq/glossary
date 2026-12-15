@@ -12,10 +12,10 @@ Weekly rotation keeps the incident response team fresh and reduces burnout. It a
 
 ## How To Implement Weekly Rotation With Spike
 
-- Go to the On-Call section in Spike and select "Create Schedule"
-- Name your schedule and choose "Weekly" as the rotation pattern
-- Add team members who will participate in the rotation
-- Set the start date and handover time for each rotation
-- Activate the schedule to begin the automatic weekly rotations
+- Go to the On-call section and click "New schedule".
+- Add team members in the order they should rotate.
+- Choose the weekly rotation.
+- Set the handoff day and time, such as Monday at 10 AM.
+- Save the schedule and add it to an escalation policy.
 
-Keep your team fresh and responsive with Spike's on—call scheduling-set up your first weekly rotation in [Spike](https://app.spike.sh/signup) today.
+Read more about [on-call schedules](https://docs.spike.sh/oncall-schedules/create-on-call-schedule). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

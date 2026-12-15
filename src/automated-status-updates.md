@@ -16,10 +16,9 @@ When an incident moves from "investigating" to "identified" status, the system a
 
 ## How To Implement Automated Status Updates With Spike
 
-- Set up status pages in Spike to share real-time updates with users and teams.
-- Link incident status changes to automatic updates on your status page.
-- Use templates to send pre-written updates as incidents move through different stages.
-- Schedule regular notification intervals for ongoing incidents, so stakeholders keep up to date.
-- All updates are logged for easy review after resolution.
+- Create a status page for the services your customers use.
+- Add the "Create incident on status page" action to a Playbook so matching incidents are published without manual work.
+- A second action can mark the status page incident as resolved.
+- Subscribers can be notified of each update by email.
 
-Keep everyone informed and cut down on manual updates—try automated status updates with [Spike](https://app.spike.sh/signup).
+Read more about [actions in Playbooks](https://docs.spike.sh/playbooks/actions-in-playbooks). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

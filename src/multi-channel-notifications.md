@@ -16,9 +16,9 @@ When a critical database failure occurs, the incident management system sends an
 
 ## How To Implement Multi-Channel Notifications With Spike
 
-- Add your preferred channels like phone, SMS, WhatsApp, Telegram, email, Slack, or Teams in Spike settings
-- Set up an escalation policy to send alerts to one or more channels at each step
-- Choose how long Spike should wait before moving to the next channel or person
-- You can customize channels for each on-call schedule or escalation level
+- Spike can alert people by phone call, SMS, WhatsApp, Telegram, email, push, Slack, Microsoft Teams, and Discord.
+- Add one or more channels to each level of an escalation policy.
+- Set how long Spike waits before it moves to the next level.
+- Each person can choose different channels for office hours in their own settings.
 
-Reach your team fast—set up multi-channel notifications in [Spike](https://app.spike.sh/signup) and never miss a critical alert.
+Read more about [escalation policies](https://docs.spike.sh/escalations/introduction-to-escalations). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

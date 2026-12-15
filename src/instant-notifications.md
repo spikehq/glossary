@@ -16,9 +16,9 @@ A payment gateway failure triggers simultaneous alerts to the on-call engineer v
 
 ## How To Implement Instant Notifications With Spike
 
-- Add your team members and set their contact methods in Spike
-- Choose alert rules for channels like phone, SMS, Slack, and mobile push
-- Spike sends critical alerts instantly through each channel, so no message is missed
-- Include links and incident details in every alert for faster action
+- Each person adds their own phone number and connects channels such as Slack or the mobile app.
+- An escalation policy decides who is alerted and on which channels.
+- Phone calls, SMS, push, WhatsApp, Telegram, email, Slack, and Microsoft Teams can go out at the same level.
+- Critical alerts in the mobile app make a sound even when the phone is on mute.
 
-Sign up for [Spike](https://app.spike.sh/signup) and get critical alerts delivered instantly to your team.
+Read more about [escalation policies](https://docs.spike.sh/escalations/introduction-to-escalations). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

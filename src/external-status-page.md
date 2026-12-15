@@ -16,11 +16,11 @@ During a major cloud service disruption, a company's status page shows which spe
 
 ## How To Create External Status Page With Spike
 
-- Go to your Spike dashboard and choose “Status Pages.”
-- Click “Create Status Page” and enter your page name and details.
-- Add your services or components to show their current status.
-- Customize your page URL and branding to match your company.
-- Publish updates for incidents, outages, and maintenance in real time.
-- Let users subscribe for email or webhook notifications about status changes.
+- Open Status Pages and click "New status page".
+- Add a name, description, and logo, and choose the URL.
+- Set the visibility to Public.
+- Add the components your customers rely on, such as the website or API.
+- Declare incidents and planned maintenance on the page and post updates as things change.
+- Visitors can subscribe by email, RSS, Slack, or Microsoft Teams.
 
-Build trust and keep your users informed—create your external status page today with [Spike](https://app.spike.sh/signup).
+Read more about [Spike status pages](https://docs.spike.sh/status-pages/create-status-page). You can try it with a free [Spike](https://app.spike.sh/signup) trial.
