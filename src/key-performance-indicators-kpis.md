@@ -39,4 +39,4 @@ Problem management looks at causes rather than single incidents. Useful KPIs her
 
 ## How To Track KPIs With Spike
 
-Spike's MCP server can return MTTA, MTTR, and the integrations with the highest number of incidents for any time window. You can ask for them in plain language from an AI assistant. See the [Spike MCP docs](https://docs.spike.sh/mcp).
+Spike's MCP server can return MTTA, MTTR, and the integrations with the highest number of incidents for any time window. You can ask for them in plain language from an AI assistant. See the [Spike MCP docs](https://docs.spike.sh/mcp/remote-mcp-server).
