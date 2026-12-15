@@ -16,11 +16,11 @@ If a critical system outage isn't resolved within 30 minutes, the policy might d
 
 ## How To Create Escalation Policy With Spike
 
-- Head to the escalations section on your Spike dashboard and click "new escalation."
-- Give your policy a clear name that identifies the team members included.
-- Add multiple escalation levels with specific time intervals between them.
-- Select alert channels for each level - phone calls for critical issues, Slack/Teams for less urgent ones.
-- Set up wait times before escalation to filter out self-resolving incidents.
-- Configure acknowledge timeouts to prevent forgotten incidents after acknowledgment.
+- Go to Escalations and click "New escalation".
+- Give the policy a clear name.
+- Add one or more levels and choose who is alerted at each level.
+- Pick the channels, such as phone calls for urgent incidents and Slack for the rest.
+- Set how long Spike waits before it moves to the next level.
+- Attach the policy to an integration. You can also set an acknowledge timeout there.
 
-Create your first escalation policy with [Spike](https://app.spike.sh/signup) today and make sure the right people get alerted at the right time.
+Read more about [how to create an escalation policy](https://docs.spike.sh/escalations/how-to-create-an-escalation-policy). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

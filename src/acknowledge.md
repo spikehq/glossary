@@ -12,9 +12,9 @@ A system monitoring tool detects high CPU usage and sends an alert to the on-cal
 
 ## How To Acknowledge With Spike
 
-- Spike lets you acknowledge alerts with one click from web, mobile, email, or chat app.
-- Acknowledged incidents are instantly visible to teammates, cutting duplicate effort.
-- You can assign the alert to yourself or another team member after acknowledging.
-- Spike records who acknowledged the incident and when.
+- You can acknowledge an incident from the dashboard, the mobile app, Slack, Microsoft Teams, a phone call, an SMS, or an email reply.
+- Spike stops escalating the incident once it is acknowledged.
+- An acknowledge timeout can move the incident back to triggered if it is not resolved in time.
+- The activity log shows who acknowledged the incident and when.
 
-Start managing incidents in [Spike](https://app.spike.sh/signup) and never miss an alert—try acknowledging your first alert today.
+Read more about [changing an incident status](https://docs.spike.sh/incidents/how-to-change-incident-status). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

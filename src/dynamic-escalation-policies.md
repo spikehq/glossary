@@ -16,10 +16,9 @@ A critical payment service outage automatically escalates to senior engineers af
 
 ## How To Implement Dynamic Escalation Policies With Spike
 
-- Set custom escalation rules based on incident severity, time of day, or service type.
-- Add multiple layers to your escalation policy with different responders or teams.
-- Adjust escalation timeouts to make sure incidents move quickly to the next layer if unacknowledged.
-- Use schedules to handle on-call rotation and automatic escalations without manual effort.
-- Update policies anytime as your team's needs change.
+- Create more than one escalation policy, such as one for urgent incidents and one for the rest.
+- Use an alert routing rule to load the right policy based on severity, incident details, or time of day.
+- Set a wait time at each level before Spike alerts the next person.
+- Add on-call schedules to a policy so it always reaches whoever is on call.
 
-Give dynamic escalation a try—set up your first policy in minutes with [Spike](https://app.spike.sh/signup).
+Read more about [alert routing rules](https://docs.spike.sh/alerts/alert-rules). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

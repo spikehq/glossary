@@ -16,10 +16,9 @@ A cloud infrastructure team sets up filters to suppress notifications about CPU 
 
 ## How To Implement Alert Filtering With Spike
 
-- Set up filters in Spike to block low-priority or irrelevant alerts before they reach your team.
-- Use integration settings to send alerts only for specific outcomes, like failed builds or high-severity incidents.
-- Adjust severity and priority levels so only important alerts trigger notifications.
-- Spike groups repeated incidents and suppresses alerts while an incident is open, cutting down noise.
-- You can fine-tune filters for each integration, matching your team’s needs.
+- An alert routing rule can ignore an incident based on its title or details, so it is never created.
+- A rule can also create the incident as already resolved, which keeps a record without an alert.
+- Conditions can use the title, details, priority, severity, repeat count, time of day, or day of the week.
+- AND/OR logic lets you combine conditions in one rule.
 
-Cut alert noise and help your team focus—set up alert filtering in [Spike](https://app.spike.sh/signup) today.
+Read more about [alert routing rules](https://docs.spike.sh/alerts/alert-rules). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

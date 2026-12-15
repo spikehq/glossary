@@ -16,9 +16,9 @@ A customer-facing payment system experiences intermittent failures. The first-le
 
 ## How To Implement Incident Escalation With Spike
 
-- Set up escalation policies in Spike to define who gets alerted first and who next
-- Choose time limits for each step so Spike moves the incident to the next person if there’s no response
-- Add backup contacts or teams for critical issues to prevent missed incidents
-- Edit or pause escalations any time as your team grows or changes
+- An escalation policy defines who is alerted first and who comes next.
+- Set a wait time at each level. Spike moves on if nobody acknowledges the incident.
+- You can alert several people at the same level for critical incidents.
+- Anyone can also escalate an incident by hand from the incident page or during a phone alert.
 
-Set up reliable incident escalation in minutes—start with [Spike](https://app.spike.sh/signup) and keep every incident moving forward.
+Read more about [escalation policies](https://docs.spike.sh/escalations/introduction-to-escalations). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

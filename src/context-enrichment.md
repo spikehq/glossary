@@ -16,10 +16,9 @@ An alert for a server outage is enriched with information about the server's loc
 
 ## How To Implement Context Enrichment With Spike
 
-- Add context to incident alerts by sending custom fields through your monitoring tools and webhooks.
-- Use Spike’s Title Remapper to rewrite alert titles for clarity and remove noise.
-- Attach links to runbooks, dashboards, or recent deployments for quick reference.
-- Include tags like severity or impacted services to help responders understand the scope.
-- All enriched data appears in the incident timeline, making it easy to access during response.
+- Title Remapper rewrites incident titles with values from the payload.
+- The incident page shows the full payload, and you can search it or copy any key.
+- Playbooks can add links to runbooks, dashboards, or deploy pipelines.
+- Notes from your team stay on the incident, so later responders can follow what happened.
 
-Make your alerts actionable—try enriching your incident context with [Spike](https://app.spike.sh/signup) today.
+Read more about [Title Remapper](https://docs.spike.sh/alerts/title-remapper). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

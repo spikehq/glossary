@@ -2,3 +2,5 @@
 # the spike.sh edge strips it), so targets are absolute spike.sh URLs.
 /containerized%20recovery/ https://spike.sh/glossary/containerized-recovery/ 301
 /containerized%20recovery https://spike.sh/glossary/containerized-recovery/ 301
+/single-point-of-failure/ https://spike.sh/glossary/single-point-of-failure-spof/ 301
+/single-point-of-failure https://spike.sh/glossary/single-point-of-failure-spof/ 301

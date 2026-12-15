@@ -16,10 +16,10 @@ A critical production outage alert initially goes to the on-call engineer. After
 
 ## How To Implement Automated Escalation With Spike
 
-- Set up escalation policies in Spike tailored to your team’s needs.
-- Add multiple steps, such as different teams or roles, each with its own time threshold.
-- Use conditions like incident severity or business hours to control who gets alerted and when.
-- Spike tracks acknowledgment and automatically moves to the next step if there’s no response.
-- You can send critical escalations by call, SMS, or chat so nothing slips through.
+- Create an escalation policy with one or more levels.
+- Set how long Spike waits at each level before it alerts the next person.
+- Each level can alert people by phone call, SMS, email, Slack, and other channels at the same time.
+- An alert routing rule can load a different policy based on severity or time of day.
+- Escalation stops when someone acknowledges or resolves the incident.
 
-Keep your incidents moving and always get the right eyes on the problem—set up automated escalations with [Spike](https://app.spike.sh/signup).
+Read more about [escalation policies](https://docs.spike.sh/escalations/introduction-to-escalations). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

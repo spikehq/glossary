@@ -16,10 +16,10 @@ After a payment system outage, an RCA reveals that the incident started with a n
 
 ## How To Conduct Root Cause Analysis (RCA) With Spike
 
-- Open the incident in Spike and review the timeline and all related alerts
-- Use the incident notes and comments to document findings as you investigate
-- Assign the incident to the right team or expert for deeper analysis
-- Add a post-incident review to capture the root cause, actions taken, and lessons learned
-- Share the RCA report with your team for future reference
+- Open the incident and read through the activity log and payload.
+- Check how often the incident has repeated and how it was resolved before.
+- Use notes to record what you find and tag teammates who can help.
+- Create a Jira, Linear, or ClickUp task for the permanent fix.
+- Add a resolution note with the cause and the fix. Each incident keeps resolution notes that teams use as post-mortems.
 
-Start using Spike to make root cause analysis simple and actionable—[sign up now](https://app.spike.sh/signup).
+Read more about [incident statuses](https://docs.spike.sh/incidents/incident-statuses). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

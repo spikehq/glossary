@@ -16,9 +16,9 @@ When a database server issue occurs, the notification system automatically route
 
 ## How To Implement Notification Routing With Spike
 
-- Set up routing rules in Spike to direct incidents based on source, severity, or keywords
-- Choose who gets notified for each type of alert—individuals or entire teams
-- Pick preferred channels like phone call, SMS, email, or Slack for each rule
-- Adjust escalation paths to notify backup responders if no one acknowledges
+- Create an alert routing rule with conditions on the title, details, priority, or severity.
+- Load the escalation policy that fits. The policy sets who is alerted and on which channels.
+- Send the incident to another team when it belongs there.
+- Add a second level to the policy so a backup is alerted if nobody acknowledges.
 
-Route critical alerts to the right people, fast. Try Spike’s notification routing—[start your free trial now](https://app.spike.sh/signup).
+Read more about [alert routing rules](https://docs.spike.sh/alerts/alert-rules). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

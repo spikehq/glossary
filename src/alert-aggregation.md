@@ -16,10 +16,8 @@ When a network switch fails, it might trigger dozens of alerts from dependent se
 
 ## How To Implement Alert Aggregation With Spike
 
-- Set up Spike to group similar alerts from the same source or with matching tags.
-- Use time windows to combine alerts that happen close together.
-- Alerts with the same issue type merge into a single incident, showing the total impacted.
-- Review a single timeline in Spike for all related activity and updates.
-- Change aggregation rules anytime to fit your team’s workflow.
+- When the same incident triggers again while it is open, Spike adds it to the open incident.
+- The incident shows how many times it has repeated, along with the first and last occurrence.
+- Alert routing rules can act on the repeat count. A rule can raise the priority once an incident repeats a set number of times.
 
-Combine related alerts and cut notification chaos. Try alert aggregation now with [Spike](https://app.spike.sh/signup).
+Read more about [how Spike groups incidents](https://docs.spike.sh/incidents/grouping-incidents). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

@@ -16,10 +16,9 @@ When a server monitoring tool detects high CPU usage, the automated triage workf
 
 ## How To Implement Automated Triage Workflow With Spike
 
-- Set up custom rules in Spike to auto-categorize incidents by severity, source, or keywords.
-- Use routing policies to send each incident type to the right team or on-call member.
-- Add automatic assignments and set priorities based on incident details in the payload.
-- Attach relevant context, like logs or runbooks, using Spike’s incident templates.
-- Track every step of your triage process through Spike’s incident timeline.
+- Alert routing rules check every new incident against the conditions you set.
+- A rule can set priority and severity, reassign the incident, or send it to another team.
+- Known noise can be ignored or resolved by the rule.
+- Playbooks can add links such as runbooks and create a ticket in Jira, Linear, or ClickUp.
 
-Automate your triage process—save time and move faster with [Spike](https://app.spike.sh/signup).
+Read more about [alert routing rules](https://docs.spike.sh/alerts/alert-rules). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

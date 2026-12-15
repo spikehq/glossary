@@ -16,10 +16,10 @@ An on-call engineer receives alerts for five consecutive nights, losing signific
 
 ## How To Reduce Burnout With Spike
 
-- Use Spike’s on-call scheduling to spread shifts fairly and avoid overloading anyone.
-- Set up escalation policies so the same person is not always the one responding.
-- Pause notifications during off-hours or breaks with Out of Office and Cooldown modes.
-- Route lower-priority alerts to chat or email and save phone calls for urgent issues.
-- Track incident trends to spot patterns and adjust workloads before burnout happens.
+- On-call schedules rotate shifts across the team on a daily, weekly, or custom interval.
+- Escalation policies bring in the next person, so one responder does not carry every incident.
+- Out of office stops your alerts and can pass your shifts to a colleague or the next person.
+- Alert routing rules can keep low-priority incidents on chat or email and save phone calls for urgent ones.
+- On-call shift reports show how much time each person has spent on call.
 
-Give your team the tools to recover and stay sharp—try [Spike](https://app.spike.sh/signup) for balanced incident response.
+Read more about [Out of office in Spike](https://docs.spike.sh/alerts/personal-alerts-management/out-of-office). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

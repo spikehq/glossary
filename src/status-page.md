@@ -16,9 +16,10 @@ During a cloud service disruption, a company's Status Page shows a partial outag
 
 ## How To Create Status Page With Spike
 
-- Go to the Status Pages section in your Spike dashboard
-- Click "Create Status Page" and pick the services you want to display
-- Add incidents and updates directly from your Spike dashboard
-- Share your unique status page link with users or embed it on your site
+- Open Status Pages and click "New status page".
+- Add the components you want to show, such as your website or API.
+- Choose whether the page is public or private.
+- Declare an incident when something breaks and post updates until it is resolved.
+- Share the link or add the status widget to your website.
 
-Keep users informed with real-time updates—create your free status page on [Spike](https://app.spike.sh/signup) today.
+Read more about [Spike status pages](https://docs.spike.sh/status-pages/create-status-page). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

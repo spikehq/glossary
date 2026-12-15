@@ -16,10 +16,9 @@ A basic "disk space critical" alert gets enriched with information about which s
 
 ## How To Implement Alert Enrichment With Spike
 
-- Spike automatically parses incident payloads into human-readable formats, making alerts instantly understandable.
-- Add custom fields to your alerts to include relevant context like service impact, owner details, and priority levels.
-- Link directly to runbooks, dashboards, and documentation within your alerts for quick access.
-- Use Spike's integrations with Jira, ClickUp, and Linear to pull in project management data.
-- Spike displays alert history alongside new incidents, showing patterns and related past issues.
+- Title Remapper builds a clear incident title from the payload your monitoring tool sends.
+- Alert routing rules can set the priority and severity when the incident is created.
+- Playbooks can add links, such as a runbook or a pull request.
+- The incident page shows how often the incident has repeated and how it was resolved before.
 
-Get more context with every alert and cut resolution time in half with [Spike](https://app.spike.sh/signup).
+Read more about [Title Remapper](https://docs.spike.sh/alerts/title-remapper). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

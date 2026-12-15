@@ -16,7 +16,8 @@ An e-commerce company compares this year's holiday season incidents to last year
 
 ## How To Implement YOY Incident Analysis With Spike
 
-- Use Spike's analytics to compare incident data year-over-year.
-- Track changes in incident frequency, response time, and resolution speed over time.
+- Connect Spike's MCP server to an AI assistant such as Claude or ChatGPT.
+- Ask for total incidents, MTTA, and MTTR for this year and for last year.
+- Compare the integrations with the highest number of incidents in each period.
 
-Gain insights into your incident management strategy and make informed decisions with [Spike](https://app.spike.sh/signup).
+Read more about [Spike's MCP server](https://docs.spike.sh/mcp/remote-mcp-server). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

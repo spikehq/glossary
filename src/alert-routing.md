@@ -16,10 +16,9 @@ When a payment processing service experiences an outage, the alert routing syste
 
 ## How To Implement Alert Routing With Spike
 
-- Go to the Alerts section and create a new alert rule.
-- Set conditions based on keywords, severity, priority, or incident details.
-- Choose actions like assigning to a team, changing escalation, or sending to Slack.
-- Use AND/OR logic to combine conditions for flexible routing.
-- You can route critical alerts to phone calls and less urgent ones to chat apps.
+- Create a rule with conditions, such as the incident title, details, priority, severity, or time of day.
+- Combine conditions with AND/OR logic.
+- Choose what happens next: load an escalation policy, reassign the incident, send it to another team, or ignore it.
+- The escalation policy decides who gets alerted and on which channel.
 
-Route alerts to the right people every time—get started with [Spike](https://app.spike.sh/signup) and set up your first alert rule now.
+Read more about [alert routing rules](https://docs.spike.sh/alerts/alert-rules). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

@@ -16,10 +16,10 @@ During a major service outage, a company activates a virtual war room where engi
 
 ## How To Implement Collaborative Incident Response With Spike
 
-- Spike lets you tag teams and users on any incident for instant collaboration
-- Use the timeline to post updates, share files, and keep everyone in sync
-- Chat tools like Slack and Microsoft Teams integrate with Spike for seamless communication
-- Assign tasks or incidents to different teams with a few clicks
-- Everyone can see incident progress and next steps in one place
+- Add responders to an incident from the incident page or from Slack.
+- Use notes to share updates and tag teammates with @name.
+- Create a dedicated Slack channel for the incident from the alert message.
+- Start a Google Meet from the incident page when the team needs to talk.
+- The activity log keeps every action in one place.
 
-Bring your teams together and resolve incidents faster—start collaborating with [Spike](https://app.spike.sh/signup) today.
+Read more about [war rooms in Spike](https://docs.spike.sh/collaboration/war-rooms). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

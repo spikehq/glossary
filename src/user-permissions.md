@@ -16,7 +16,9 @@ In an incident management platform, permissions are configured so that on-call e
 
 ## How To Implement User Permissions With Spike
 
-- Assign custom roles with specific permissions to control what actions users can take.
-- Manage access to sensitive data and maintain accountability through audit trails.
+- Spike has four default roles: Admin, Manager, Responder, and Viewer.
+- Admins can edit what each role is allowed to do.
+- You can create a custom role if none of the defaults fit.
+- Permissions can also be changed for one person.
 
-Implement secure user permissions and streamline your incident response with [Spike](https://app.spike.sh/signup) today.
+Read more about [roles and access](https://docs.spike.sh/administration/roles-and-access). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

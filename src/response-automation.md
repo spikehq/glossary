@@ -16,10 +16,10 @@ When a database server reaches 90% CPU utilization, an automated response system
 
 ## How To Implement Response Automation With Spike
 
-- Go to Playbooks in Spike and create a new one.
-- Pick the trigger event, like when a new incident is created.
-- Add actions such as sending alerts, running scripts, or updating status pages.
-- Set conditions to match incident type, priority, or keywords.
-- Save and activate your Playbook. It will now run automatically when triggered.
+- Create a Playbook and add the steps you want Spike to run, in order.
+- Steps can add responders, set priority, start a war room, create a ticket, or update your status page.
+- An outbound webhook step can trigger your own scripts.
+- Set conditions such as a keyword, priority, or severity so the Playbook runs on matching incidents.
+- You can also run a Playbook by hand from an incident.
 
-Automate your incident response with Spike and resolve issues faster—get started with [Spike](https://app.spike.sh/signup) today!
+Read more about [Playbooks](https://docs.spike.sh/playbooks/introduction-to-playbooks). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

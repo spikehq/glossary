@@ -16,10 +16,10 @@ When a major e-commerce platform experiences a payment processing outage, the sy
 
 ## How To Build Customer Notification System With Spike
 
-- Set up a public or private status page in Spike for real-time updates.
-- Trigger customer notifications by posting incidents from your dashboard or API.
-- Choose to send email, SMS, or webhooks to reach customers directly.
-- Customize incident messages and updates to match your brand voice.
-- Schedule maintenance events to keep customers informed ahead of time.
+- Create a public status page for customers or a private one for your own organisation.
+- Visitors can subscribe by email, RSS, Slack, or Microsoft Teams.
+- Declare an incident on the page and choose whether to notify subscribers.
+- Planned maintenance can notify subscribers at the start and end of the window.
+- Your logo, brand colors, and custom domain keep the page in your own style.
 
-Keep your customers updated and build trust—get started with your own notification system on [Spike](https://app.spike.sh/signup).
+Read more about [status page subscribers](https://docs.spike.sh/status-pages/manage-your-subscribers). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

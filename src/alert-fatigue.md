@@ -12,10 +12,10 @@ A DevOps engineer receives over 200 alerts during their shift, with 90% being fa
 
 ## How To Reduce Alert Fatigue With Spike
 
-- Spike filters non-essential alerts automatically, so you only get notifications that need attention.
-- Use Spike's suppression engine to cut down 97% of noise from repeat incidents.
-- Set up smart alert routing to direct critical alerts to phone calls and less urgent ones to Slack.
-- Enable work modes like Deep Work, Cooldown, and Out of Office to manage notifications during focus time or breaks.
-- Customize severity and priority settings to influence which alerts reach you and how.
+- Spike groups repeat incidents and does not alert you again while the incident is open.
+- Alert routing rules can send urgent incidents to a policy with phone calls and the rest to Slack.
+- You can mute an incident for a set time, from one hour to forever.
+- Personal settings let you choose different alert channels during and outside office hours.
+- Out of office stops your alerts while you are away.
 
-Start reducing alert fatigue today and improve your team's response quality with [Spike](https://app.spike.sh/signup).
+Read more about [personal alert settings](https://docs.spike.sh/alerts/personal-alerts-management). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

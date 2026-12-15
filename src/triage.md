@@ -16,7 +16,9 @@ A security operations center receives many alerts daily. An analyst quickly revi
 
 ## How To Implement Triage With Spike
 
-- Use Spike's incident severity filter to quickly categorize alerts based on urgency.
-- Prioritize incidents with customizable labels that highlight impact and priority.
+- Set priority (P1 to P5) and severity (SEV1 to SEV3) from the incident list or the incident page.
+- Filter the list to see only critical incidents or the ones assigned to you.
+- Reassign the incident or add responders who can help.
+- Alert routing rules can do the first sort before anyone looks at the incident.
 
-Start triaging incidents efficiently with [Spike](https://app.spike.sh/signup) today.
+Read more about [priority and severity in Spike](https://docs.spike.sh/incidents/priority-and-severity). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

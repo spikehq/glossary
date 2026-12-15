@@ -16,10 +16,9 @@ An e-commerce platform automatically assigns highest priority to payment process
 
 ## How To Implement Alert Prioritization With Spike
 
-- Set priority and severity for each incident when alerts arrive in Spike.
-- Use rules to auto-assign priority based on keywords or integration sources.
-- Route high-priority alerts to phone or SMS, and low-priority ones to email or Slack.
-- Filter and group incidents by priority on the incident dashboard.
-- Teams can focus on the most urgent issues without ignoring minor ones.
+- Spike has five priorities, P1 to P5, and three severities, SEV1 to SEV3.
+- You can set them by hand, or let an alert routing rule or a Playbook set them.
+- A rule can load a policy with phone calls for P1 incidents and one with Slack alerts for the rest.
+- Spike remembers the priority and severity for the next time the same incident triggers.
 
-Start assigning priority to your alerts with [Spike](https://app.spike.sh/signup) and help your team focus on what matters most.
+Read more about [priority and severity in Spike](https://docs.spike.sh/incidents/priority-and-severity). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

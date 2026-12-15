@@ -16,9 +16,9 @@ A cloud service provider uses an integrated status page that automatically refle
 
 ## How To Implement Integrated Status Pages With Spike
 
-- Create a status page in Spike and link your key services.
-- Connect your monitoring tools or set up webhooks for real-time updates.
-- Choose which incidents show up publicly and write clear, human updates when you need to.
-- Share the status page link with customers or embed it in your site.
+- Create a status page and add the components you want to show.
+- Create a status page incident from the incident page in Spike.
+- A Playbook can also publish matching incidents to the page and resolve them later.
+- Share the link with customers or add the status widget to your website.
 
-Keep users in the loop and build trust—set up your integrated status page with [Spike](https://app.spike.sh/signup) now.
+Read more about [actions in Playbooks](https://docs.spike.sh/playbooks/actions-in-playbooks). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

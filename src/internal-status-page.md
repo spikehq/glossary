@@ -16,9 +16,10 @@ A company's internal status page shows that the HR portal is experiencing slowne
 
 ## How To Create Internal Status Page With Spike
 
-- Go to Spike’s Status Pages section and click “Create Status Page”
-- Choose “Internal” as the visibility setting
-- Add the systems or services you want to track
-- Share the private link with your team for real-time updates
+- Open Status Pages and click "New status page".
+- Keep the page private so only people in your organisation can see it.
+- Add the systems your teams depend on as components.
+- Post incidents and planned maintenance as you would on a public page.
+- People need a Spike account to subscribe to a private page.
 
-Give your team instant clarity on outages. Try building your own internal status page with [Spike](https://app.spike.sh/signup).
+Read more about [Spike status pages](https://docs.spike.sh/status-pages/create-status-page). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

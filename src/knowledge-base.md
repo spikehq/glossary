@@ -23,9 +23,9 @@ During a critical database outage, an on-call engineer consults the knowledge ba
 
 ## How To Create Knowledge Base With Spike
 
-- Add resolution notes to each incident in Spike as you resolve them
-- Use these notes to document fixes, troubleshooting steps, and key learnings
-- Search past incidents in Spike to find solutions and patterns quickly
-- Share these notes with your team so everyone learns from each incident
+- Add a resolution note when you resolve an incident to record what fixed it.
+- Use notes for the steps you tried along the way.
+- Filter the incident list to see only the ones that have a resolution note.
+- When the same incident triggers again, the incident page shows how it was resolved before.
 
-Build a living knowledge base as you work—start documenting solutions in [Spike](https://app.spike.sh/signup) today.
+Read more about [incident statuses](https://docs.spike.sh/incidents/incident-statuses). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

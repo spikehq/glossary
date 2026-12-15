@@ -16,10 +16,9 @@ During a network outage, the incident management system automatically sends upda
 
 ## How To Implement Follow-Up Notification With Spike
 
-- Spike sends follow-up notifications automatically through channels like Slack, Teams, SMS, and email.
-- Set up escalation policies to send updates at regular intervals or when incident status changes.
-- Use Playbooks to automate status updates and share progress with stakeholders.
-- Customize notification rules for each incident type or team.
-- All updates are logged, so everyone stays informed without manual effort.
+- An escalation policy alerts the next level if nobody acknowledges the incident.
+- Repeat escalations restart the policy from the top, up to five times.
+- An acknowledge timeout resumes alerts if an acknowledged incident is not resolved in time.
+- Resolved alerts tell the people who were alerted that the incident is over.
 
-Keep your team and stakeholders in the loop—start automating follow-up notifications with [Spike](https://app.spike.sh/signup).
+Read more about [repeat escalations](https://docs.spike.sh/escalations/repeat-escalations). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

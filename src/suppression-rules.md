@@ -16,9 +16,10 @@ During a planned database maintenance window, the monitoring system would normal
 
 ## How To Implement Suppression Rules With Spike
 
-- Go to your Spike dashboard and open the incident settings.
-- Set up rate limiting to suppress duplicate incidents for one minute.
-- Spike auto-suppresses repeat alerts when an incident is acknowledged or resolved.
-- No extra steps are needed—Spike handles suppression for you.
+- Spike groups repeats under the open incident without any setup.
+- Rate limiting is automatic too. It starts when the same incident triggers 20 or more times within 60 seconds.
+- An alert routing rule can ignore incidents that match a title or detail you set.
+- Time conditions let a rule apply only at certain hours or on certain days.
+- You can also mute a single incident for a set time.
 
-Cut alert noise and focus on real issues. Try Spike’s built-in suppression rules by signing up [here](https://app.spike.sh/signup).
+Read more about [alert routing rules](https://docs.spike.sh/alerts/alert-rules). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

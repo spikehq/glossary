@@ -16,7 +16,9 @@ A company classifies incident urgency into three levels: High (requires immediat
 
 ## How To Implement Urgency Classification With Spike
 
-- Use Spike to set up urgency levels based on your team's needs.
-- Classify incidents into categories like high, medium, or low to guide response priorities.
+- Spike uses priority for urgency: P1 is urgent, P2 is high, P3 is medium, P4 is low, and P5 is info.
+- Anyone on the team can set the priority on an incident.
+- Alert routing rules can set it from the incident title or details.
+- A rule can then load a policy that matches the urgency, such as phone calls for P1.
 
-Start prioritizing incidents effectively with urgency classification in [Spike](https://app.spike.sh/signup).
+Read more about [priority and severity in Spike](https://docs.spike.sh/incidents/priority-and-severity). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

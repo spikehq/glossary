@@ -16,10 +16,9 @@ When a server's CPU usage exceeds 90% for more than five minutes, the monitoring
 
 ## How To Implement Automated Incident Creation With Spike
 
-- Connect Spike with your monitoring tools using simple webhooks or built-in integrations.
-- Spike instantly creates incidents when your monitoring system detects a problem.
-- You can map details like severity, affected service, and description from the payload.
-- Use custom rules in Spike to trigger incidents only for conditions that matter to your team.
-- Incident creation is logged with full context, so your team has all the details right away.
+- Connect your monitoring tools with 180+ integrations or a webhook.
+- Spike creates an incident when an alert comes in and starts the escalation policy.
+- Repeats are added to the open incident and do not create a new one.
+- An alert routing rule can ignore alerts that should not become incidents.
 
-Automate your incident response today with [Spike](https://app.spike.sh/signup).
+Read more about [integrations in Spike](https://docs.spike.sh/integrations-guideline/create-integration-and-service-on-dashboard). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

@@ -16,8 +16,9 @@ An e-commerce platform experiences a partial outage. The severity automation sys
 
 ## How To Implement Severity Automation With Spike
 
-- Define severity levels for incidents in Spike based on your team’s needs
-- Use rules in your integrations to auto-tag incidents with severity levels like Critical, High, or Low
-- Set up workflows to route severe incidents to the right team instantly
+- Spike has three severities: SEV1 (high), SEV2 (medium), and SEV3 (low).
+- An alert routing rule can set severity from the incident title, a value in the details, or the repeat count.
+- A second rule can load a stronger escalation policy for SEV1 incidents.
+- Playbooks can set severity as one of their steps.
 
-Streamline your incident prioritization with automated severity classification—try it today on [Spike](https://app.spike.sh/signup).
+Read more about [priority and severity in Spike](https://docs.spike.sh/incidents/priority-and-severity). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

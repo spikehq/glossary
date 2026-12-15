@@ -22,7 +22,9 @@ An alert from a monitoring tool automatically triggers a workflow. The workflow 
 
 ## How To Implement Workflow Automation With Spike
 
-- Spike allows you to automate incident tasks with custom workflows based on predefined rules
-- Automatically log incidents, notify teams, or create response tasks to streamline your incident management process
+- Playbooks run a set of steps on an incident in the order you choose.
+- Steps can set priority, add responders, create a Jira, Linear, or ClickUp task, or update a status page.
+- Outbound webhooks can trigger your own scripts and tools.
+- A Playbook can run on every incident that matches your conditions or when you click it.
 
-Streamline your incident response with workflow automation in [Spike](https://app.spike.sh/signup) today.
+Read more about [Playbooks](https://docs.spike.sh/playbooks/introduction-to-playbooks). You can try it with a free [Spike](https://app.spike.sh/signup) trial.

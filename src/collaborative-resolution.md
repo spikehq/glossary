@@ -16,10 +16,10 @@ A critical application outage brings together developers, infrastructure enginee
 
 ## How To Implement Collaborative Resolution With Spike
 
-- Open a shared war room in Spike for any major incident.
-- Invite teammates from any team to join with a single click.
-- Share real-time updates, root cause notes, and follow-up actions in one place.
-- Assign tasks to responders and track progress right inside the war room.
-- Keep all communication and evidence linked to the incident timeline.
+- Click "Start Google Meet" on the incident page to create a war room.
+- Invite the current responders, escalation members, or the whole team.
+- Add notes to the incident as you learn more and tag teammates with @name.
+- Create a Jira, Linear, or ClickUp task for follow-up work.
+- Add a resolution note when the incident is fixed.
 
-Bring your team together when it matters most—try collaborative resolution and war rooms in [Spike](https://app.spike.sh/signup).
+Read more about [war rooms in Spike](https://docs.spike.sh/collaboration/war-rooms). You can try it with a free [Spike](https://app.spike.sh/signup) trial.
