@@ -14,11 +14,10 @@ Postmortems create organizational learning opportunities from incidents. They he
 
 After a two-hour service outage, a team conducts a postmortem that reveals a database configuration change caused cascading failures. They document the timeline, impact (2,000 affected users), resolution steps, and identify that the lack of pre-deployment testing was the root cause.
 
-## How To Create Postmortem With Spike
+## How To Create a Postmortem With Spike
 
-- Go to any resolved incident in Spike.
-- Click “Create Postmortem” to start a ready-made template with all incident details.
-- Add your timeline, impact, root cause, and action items.
-- Share the postmortem link with your team for feedback and follow-up.
+Spike takes a slightly different approach to post-incident reviews. Each incident keeps resolution notes that teams use as post-mortems.
 
-Make every incident a learning opportunity—create your first postmortem in [Spike](https://app.spike.sh/signup).
+- Add a note on the incident and turn on **Resolution note** to record how it was resolved
+- Use the incident's activity to build the timeline
+- Publish a postmortem update on your status page to share the findings with customers
