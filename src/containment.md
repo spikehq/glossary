@@ -1,29 +1,45 @@
 ---
-excerpt: Containment is the process of limiting the scope and impact of an active incident to prevent it from spreading or causing additional damage.
+excerpt: "Containment is the act of limiting an incident so it does not spread or cause more damage. See what containment actions are, the main types, and examples."
 term: Containment
+related:
+  - initial-response
+  - service-restoration
+  - triage
 ---
-## What Is Containment
+## What Is Containment In Incident Response?
 
-Containment is the process of limiting the scope and impact of an active incident to prevent it from spreading or causing additional damage. It involves isolating affected systems, implementing temporary workarounds, and taking immediate actions to stabilize the situation.
+**Containment is the act of limiting an incident so it does not spread or cause additional damage.** It comes after detection and before the full fix. The problem still exists, but it stops getting bigger.
 
-## Why Is Containment Important
+## What Is a Containment Action?
 
-Containment stops incidents from escalating into larger problems. By quickly limiting the scope of an incident, teams can reduce customer impact, prevent cascading failures across systems, and create space to develop proper resolution strategies. Effective containment often determines how severe an incident ultimately becomes.
+A containment action is a step that limits the damage while the team looks for the cause. An immediate containment action is one you can take within minutes, such as a rollback or a blocked IP address. It is not meant to be the permanent solution.
 
-## Example of Containment
+## Short-Term vs. Long-Term Containment
 
-When a company detects unusual traffic overwhelming their API servers, they immediately implement rate limiting, temporarily disable non-essential features, and route traffic through additional servers. These containment measures keep core services running while the team investigates the root cause.
+- **Short-term containment** stops the damage now, such as taking an infected laptop off the network
+- **Long-term containment** keeps the business running until the real fix is ready, such as a patched temporary server
 
-## How to Implement Containment
+## Containment Action Examples
 
-- Develop containment strategies for common incident types
-- Create decision trees for containment actions based on incident characteristics
-- Implement technical safeguards that can be quickly activated
-- Train teams on containment procedures for their systems
-- Document containment actions for post-incident review
+| Incident | Containment action |
+|---|---|
+| A bad release causes errors | Roll back, or turn the feature off |
+| Traffic overloads an API | Apply rate limits |
+| An account is compromised | Disable the account and end its sessions |
+| Malware on one device | Isolate the device from the network |
+| One server fails | Remove it from the load balancer |
 
-## Best Practices
+## Containment vs. Eradication vs. Recovery
 
-- Prioritize containing customer-facing impacts first
-- Balance containment actions against their potential side effects
-- Communicate containment measures to all response team members
+Containment limits the damage. Eradication removes the cause, such as the malware or the faulty code. Recovery brings systems back to normal. These three are often listed together as one phase in security incident response plans.
+
+## Example Of Containment
+
+A company sees a flood of unusual requests to its API. The on-call engineer applies rate limits and turns off two features that aren't essential. Customers can still use the main product. The team then traces the traffic to one leaked API key and revokes it.
+
+## Tips For Better Containment
+
+- Write down containment steps for your common incidents in a runbook
+- Check the side effects first, because a shutdown can hurt more than the incident
+- In a security incident, save logs and evidence before you wipe or restart anything
+- Record each action and its time for the [post-incident review](https://spike.sh/glossary/post-incident-review-pir/)

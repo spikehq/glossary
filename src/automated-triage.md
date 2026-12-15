@@ -1,24 +1,41 @@
 ---
-excerpt: Automated Triage is a process that uses predefined rules and algorithms to automatically assess, categorize, and prioritize incoming incidents without human intervention.
+excerpt: "Automated triage uses rules or AI to sort alerts, set their priority, and send them to the right team. See how it works, its limits, and an example."
 term: Automated Triage
+related:
+  - triage
+  - ai-triage
+  - alert-routing
 ---
-## What Is Automated Triage
+## What Is Automated Triage?
 
-Automated Triage is a process that uses predefined rules and algorithms to automatically assess, categorize, and prioritize incoming incidents without human intervention. It routes alerts to appropriate teams based on severity, type, and other factors to speed up initial response times.
+**Automated triage uses rules or AI to sort incoming alerts, set their priority, and send them to the right team.** It is also called auto triage. A person no longer has to read each alert just to decide who should handle it.
 
-## Why Is Automated Triage Important
+## How Automated Triage Works
 
-Automated Triage reduces the manual effort needed to sort through incidents, allowing teams to focus on resolution rather than classification. It significantly decreases response times for critical issues and helps prevent alert fatigue by ensuring only relevant notifications reach responders.
+1. **Collect:** alerts arrive from monitoring, security, and support tools
+2. **Group:** repeat alerts for the same problem become one incident
+3. **Classify:** rules or a model set the priority and severity
+4. **Route:** the incident goes to the team or escalation policy that owns it
+5. **Filter:** known noise is suppressed, so nobody is alerted for it
+
+## Rule-Based vs. AI Triage
+
+Rules are predictable and easy to check: if the title contains "payments", alert the payments team. They only cover the cases you have thought of. [AI triage](https://spike.sh/glossary/ai-triage/) can handle alerts that don't match a rule, such as a new error message. Its decisions need review because it can be wrong. The two work well together.
+
+## Automated Triage vs. Automated Remediation
+
+Triage decides what an incident is and who should handle it. Remediation tries to fix it, perhaps with a restart or a rollback. Triage is usually the safer place to begin because a wrong label is easier to undo than a wrong fix.
 
 ## Example Of Automated Triage
 
-When a database server sends a high CPU usage alert, an automated triage system immediately categorizes it as a performance issue, assigns it high priority based on the server's importance, and routes it to the database team's on-call engineer with relevant context attached.
+A database server reports high CPU use. A rule sees that the server belongs to the checkout service, marks the incident as P1, and loads the database team's escalation policy. The same alert from a test server is marked as P5 and nobody gets a phone call.
 
-## How To Implement Automated Triage With Spike
+## How To Set Up Automated Triage With Spike
 
-- Set up rules in Spike to auto-assign incidents by severity, source, or keywords.
-- Use workflows to add tags, change priority, or update status the moment an alert arrives.
-- Route incidents to the right team or on-call engineer based on your chosen criteria.
-- Let Spike add key incident details so the responder gets full context without extra steps.
+Spike does this with alert routing rules. Each rule has conditions and actions:
 
-Automate your triage process and resolve incidents faster—start with [Spike](https://app.spike.sh/signup) today.
+- Conditions can use the incident's title, details, priority, severity, repeat count, time of day, or day of the week
+- Actions can set priority or severity, load an escalation policy, reassign the incident, or send it to another team
+- Rules can also ignore an incident, or resolve it after a set time
+
+See [alert routing rules](https://docs.spike.sh/alerts/alert-rules) for every condition and action.

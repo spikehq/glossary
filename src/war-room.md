@@ -1,27 +1,43 @@
 ---
-excerpt: War rooms bring teams together in one space to solve critical incidents through real-time collaboration.
+excerpt: "A war room is a space, physical or virtual, where a team works together on a major incident. See who joins, how to set one up, and an example."
 term: War Room
+related:
+  - virtual-war-room
+  - bridge-call
+  - incident-commander
 ---
-## What Is War Room
+## What Is a War Room?
 
-A War Room is a dedicated space, physical or virtual, where teams gather to manage a major incident. It brings together subject matter experts and stakeholders to collaborate on resolving the issue quickly.
+**A war room is a dedicated space where a team works together to resolve a major incident.** It can be a physical room or an online one. Everyone needed for the fix is in the same place, so decisions and updates don't get lost between tools.
 
-## Why Is War Room Important
-
-War Rooms speed up communication and decision-making during critical incidents. They help teams coordinate effectively, reduce distractions, and adapt quickly as the situation evolves. Centralized communication also keeps stakeholders informed without disrupting responders.
-
-## Example Of War Room
-
-When a major website outage occurs, the company initiates a virtual War Room using a dedicated video conference bridge and Slack channel. Key engineers, operations staff, and communication leads join immediately to diagnose the problem, coordinate fixes, and plan customer updates.
+Project teams use the term as well. There, a war room is a shared space for a launch, a migration, or another piece of work with a deadline.
 
 ## Types Of War Room
 
-- **Physical War Room:** A designated conference room equipped for incident response. Less common with remote work
-- **Virtual War Room:** Uses online tools like video conferencing, chat channels (Slack, Teams), or specialized incident management platforms
+- **Physical war room:** a meeting room with screens for dashboards and a whiteboard
+- **[Virtual war room](https://spike.sh/glossary/virtual-war-room/):** a video call plus a chat channel, which suits remote teams
 
-## How To Create War Room With Spike
+## War Room vs. Bridge Call
 
-- Spike provides a centralized platform for creating virtual War Rooms with chat and video conferencing integration.
-- Invite key team members and stakeholders to collaborate in real-time, sharing updates and decisions.
+A [bridge call](https://spike.sh/glossary/bridge-call/) is only the live call. A war room also covers the chat channel, dashboards, and notes around it.
 
-Create a seamless War Room experience with [Spike](https://app.spike.sh/signup) today.
+## Who Should Be In a War Room?
+
+- An [incident commander](https://spike.sh/glossary/incident-commander/) who leads and makes decisions
+- Engineers who know the affected systems
+- A scribe who records the timeline
+- A communications lead who updates customers and leadership
+
+A small group usually works best. Stakeholders who only need news can follow a [status page](https://spike.sh/glossary/status-page/) or a separate channel.
+
+## Example Of a War Room
+
+A website goes down at 10:00. The on-call engineer opens a video call and a Slack channel named after the incident. Two backend engineers, a network engineer, and a support lead join. They trace the problem to an expired certificate, replace it, and confirm the site is back at 10:40. The war room closes once the numbers stay stable.
+
+## How To Create a War Room With Spike
+
+- Open the incident and choose **Start Google Meet** from Quick Actions, or use your personal room link
+- Invite current responders, escalation members, or the whole team
+- Use a playbook to create the war room when an incident triggers
+
+See the [war rooms guide](https://docs.spike.sh/collaboration/war-rooms) for setup. Our post on [what a war room is](https://spike.sh/blog/what-is-a-war-room/) covers roles and setup in more depth.
