@@ -1,23 +1,51 @@
 ---
-excerpt: Incident logging is the process of creating a formal record of an incident in an incident management system.
+excerpt: "Incident logging is the act of recording an incident and its key details. See what an incident log includes, an example entry, and best practices."
 term: Incident Logging
+related:
+  - incident-identification
+  - incident-report
+  - timeline-view
 ---
-## What Is Incident Logging
+## What Is Incident Logging?
 
-Incident logging is the process of creating a formal record of an incident in an incident management system. It captures essential details including the time of occurrence, affected systems, symptoms, impact, and initial categorization.
+**Incident logging is the act of recording an incident and its key details as soon as it is found.** The record is called an incident log. It shows what happened, when it happened, who worked on it, and how it was fixed.
 
-## Why Is Incident Logging Important
+When a support team says "your incident has been logged", it means that the issue is on record and has a reference number.
 
-Proper incident logging creates a single source of truth for each incident. It provides the foundation for effective incident management, enables accurate tracking and reporting, and preserves critical information for analysis and knowledge sharing after resolution.
+## What Should an Incident Log Include?
 
-## Example Of Incident Logging
+| Field | Example |
+|---|---|
+| ID | INC-1042 |
+| Time found | 14:05 UTC, 3 March |
+| Reported by | Uptime monitor |
+| Service | Checkout API |
+| Description | 30% of payments fail with a timeout |
+| Priority and severity | P1, SEV1 |
+| Owner | On-call engineer |
+| Actions taken | Rolled back release 5.2 at 14:20 |
+| Time resolved | 14:26 UTC |
+| Cause | A slow query in the new release |
 
-After receiving reports of slow response times on the checkout page, an engineer creates an incident ticket that includes the timestamp, affected service, user impact description, initial severity assessment, and links to relevant monitoring dashboards.
+If the exact start time is not known, write the earliest sign you can find and mark it as an estimate.
 
-## How To Log Incidents With Spike
+## Incident Log vs. Server Log
 
-- Connect your monitoring tools, and Spike automatically logs incidents for you
-- You can also log incidents manually through the web UI, Slack, or API
-- Spike captures essential details and keeps a full timeline of all incident activity
+A server log is written by a machine and records each event on a system. An incident log is about one problem and tells the story for people. Server logs are often the evidence that you link from the incident log.
 
-Centralize your incident records and gain clarity. Log your next incident with [Spike](https://app.spike.sh/signup).
+## Incident Log vs. Incident Report
+
+The log is written during the incident and grows as things happen. An [incident report](https://spike.sh/glossary/incident-report/) is written afterwards and explains the impact, the cause, and the next steps.
+
+## Best Practices For Incident Logging
+
+- Log the incident first and fill in the details later
+- Use the same fields each time, so records are easy to compare
+- Write times in one time zone
+- Record what did not work as well as what did
+- Let tools log alerts on their own where you can
+- Keep passwords and customer data out of the log
+
+## How Incident Logging Works In Spike
+
+Spike creates an incident when one of your monitoring tools sends an alert. You can also create one by hand from the dashboard, Slack, or Microsoft Teams. The activity log records each alert, acknowledgment, and status change with its time. You can add notes along the way and a resolution note at the end. See [the incident lifecycle in Spike](https://docs.spike.sh/incidents/incident-lifecycle).

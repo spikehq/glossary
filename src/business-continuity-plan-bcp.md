@@ -1,29 +1,52 @@
 ---
-excerpt: A Business Continuity Plan (BCP) is a documented strategy that outlines how an organization will continue operating during unplanned disruptions in service.
+excerpt: "A business continuity plan (BCP) explains how a company keeps working during a disruption. See what it includes, BCP vs. DRP, and an IT example."
 term: Business Continuity Plan (BCP)
+related:
+  - business-continuity
+  - disaster-recovery-plan-drp
+  - business-impact-analysis-bia
 ---
-## What Is Business Continuity Plan (BCP)
+## What Is a Business Continuity Plan (BCP)?
 
-A Business Continuity Plan (BCP) is a documented strategy that outlines how an organization will continue operating during unplanned disruptions in service. It includes procedures for maintaining critical business functions during emergencies, disasters, or major incidents, and provides a roadmap for recovery to normal operations.
+**A business continuity plan (BCP) is a document that explains how a company keeps its most important work going during a disruption.** The disruption could be a data center outage, a cyberattack, a flood, or the loss of a key supplier.
 
-## Why Is Business Continuity Plan (BCP) Important
+BCP stands for business continuity plan. It is also used for business continuity planning, which is the work of making and testing that plan.
 
-A BCP protects your organization from extended downtime and financial losses during major incidents. It helps maintain customer trust by minimizing service disruptions and provides clear guidance for staff during high-stress situations. Without a BCP, organizations risk prolonged recovery times and potential business failure after significant incidents.
+## What Does a BCP Include?
 
-## Example Of Business Continuity Plan (BCP)
+- The critical services and the order in which to restore them
+- A [business impact analysis](https://spike.sh/glossary/business-impact-analysis-bia/) that shows what each hour of downtime costs
+- Recovery targets: [RTO](https://spike.sh/glossary/recovery-time-objective-rto/) for time and [RPO](https://spike.sh/glossary/recovery-point-objective-rpo/) for data
+- Backup systems, workplaces, and suppliers
+- Roles, contact details, and who can activate the plan
+- Message templates for staff and customers
+- A test schedule
 
-A cloud service provider's BCP includes procedures for switching to backup data centers if their primary facility experiences an outage. The plan details communication protocols, staff responsibilities, and recovery time objectives for each critical service. It also outlines steps for returning to normal operations once the incident is resolved.
+## BCP vs. DRP
 
-## How To Create Business Continuity Plan (BCP)
+| | BCP | [DRP](https://spike.sh/glossary/disaster-recovery-plan-drp/) |
+|---|---|---|
+| Stands for | Business continuity plan | Disaster recovery plan |
+| Scope | The whole business | IT systems and data |
+| Question it answers | How do we keep working? | How do we get systems back? |
 
-- Conduct a business impact analysis to identify critical functions
-- Develop recovery strategies for different incident scenarios
-- Document procedures for emergency response and recovery
-- Train staff on their roles during disruptions
-- Test the plan regularly through simulations and drills
+A disaster recovery plan is usually one part of the BCP.
 
-## Best Practices
+## BCP Example For a Data Center Outage
 
-- Keep your BCP documentation accessible to all stakeholders during emergencies
-- Update your plan after major incidents or significant changes to your infrastructure
-- Include communication templates and contact lists for quick deployment during incidents
+A payroll company runs in one main data center. Its BCP says that payroll runs must be back within two hours. When the data center loses power, the operations lead activates the plan. Traffic moves to the backup site and support staff send a prepared message to customers. Payroll runs again after 90 minutes.
+
+## How To Create a BCP
+
+1. List the services your company cannot work without
+2. Estimate the impact if each one stops
+3. Set recovery targets for each service
+4. Write the steps, owners, and contacts
+5. Test the plan with a drill
+6. Update it after each test, major incident, or big system change
+
+ISO 22301 is the international standard for business continuity. It can be a useful reference even if you don't plan to get certified.
+
+## Where Incident Response Fits In
+
+Incident response handles the problem itself. The BCP keeps the business running while that work goes on. Fast alerts matter for both, because a plan cannot start until someone knows there is a problem.

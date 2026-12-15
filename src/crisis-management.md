@@ -1,29 +1,49 @@
 ---
-excerpt: Crisis Management is a systematic approach to handling unexpected, disruptive events that threaten to harm an organization, its stakeholders, or the public.
+excerpt: "Crisis management is how an organization prepares for and handles events that threaten it. See the stages, an IT example, and crisis vs. incident."
 term: Crisis Management
+related:
+  - major-incident
+  - business-continuity-plan-bcp
+  - command-center
 ---
-## What Is Crisis Management
+## What Is Crisis Management?
 
-Crisis Management is a systematic approach to handling unexpected, disruptive events that threaten to harm an organization, its stakeholders, or the public. It involves identifying, assessing, and responding to crises through coordinated efforts to minimize damage and restore normal operations as quickly as possible.
+**Crisis management is how an organization prepares for, responds to, and recovers from an event that threatens its people, operations, or reputation.** The event could be a long outage, a data breach, a natural disaster, or a public scandal.
 
-## Why Is Crisis Management Important
+In short, the job is to limit the harm, make decisions with little information, and keep people informed.
 
-Crisis Management protects organizations from severe operational, financial, and reputational damage during critical incidents. It provides structure when chaos threatens to overwhelm normal processes. Well-executed crisis management can transform potential disasters into opportunities to demonstrate organizational resilience and leadership.
+## Incident Management vs. Crisis Management
 
-## Example Of Crisis Management
+| | Incident management | Crisis management |
+|---|---|---|
+| Scope | One service or system | The whole organization |
+| Led by | [Incident commander](https://spike.sh/glossary/incident-commander/) or on-call engineer | Senior leaders |
+| Focus | Fix the problem | Protect people, trust, and the business |
+| Typical length | Minutes to hours | Days to months |
 
-During a major service outage affecting thousands of customers, a company activates its crisis management plan. The crisis team quickly establishes a command center, assigns clear roles, communicates transparently with affected users, and mobilizes technical teams to resolve the issue while maintaining regular status updates.
+A crisis can start as an incident. Both teams then work in parallel: engineers fix the system, while the crisis team handles customers, legal questions, and the press.
 
-## How To Implement Crisis Management
+## When Does an Incident Become a Crisis?
 
-- Develop a comprehensive crisis management plan with clear roles and responsibilities
-- Create communication templates and protocols for different crisis scenarios
-- Form a crisis management team with representatives from key departments
-- Conduct regular crisis simulations and tabletop exercises
-- Establish monitoring systems to detect potential crises early
+- Customer data has been exposed
+- A core service is down with no clear recovery time
+- People's safety is at risk
+- Regulators or the press are involved
 
-## Best Practices
+It helps to agree on these conditions early. The choice is harder to make in the middle of an outage.
 
-- Practice transparent communication with all stakeholders during a crisis
-- Document all decisions and actions taken for post-crisis review
-- Conduct thorough post-mortems after each crisis to improve future responses
+## Stages Of Crisis Management
+
+1. **Prevention:** find the biggest risks and reduce them
+2. **Preparation:** write the plan, choose the team, and practice
+3. **Response:** activate the plan, share facts, and make decisions
+4. **Recovery:** return to normal work and support the people affected
+5. **Learning:** review what happened and update the plan
+
+## Example Of IT Crisis Management
+
+A cloud company finds that attackers have copied customer records. Engineers close the gap within an hour, but the crisis goes on. The crisis team informs customers the same day, contacts the regulator, and posts daily updates. A month later, it publishes what went wrong and what has changed.
+
+## Who Is On a Crisis Management Team?
+
+A typical team has a leader with the power to decide, along with people from operations, legal, communications, HR, and customer support. Each role needs a backup, because a crisis can start when someone is on holiday.
